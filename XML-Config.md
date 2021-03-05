@@ -174,7 +174,26 @@ Contains an optional **layout** element:
 
 ### Template
 
-TODO:
+* **%p** - log level.
+* **%c** - log name.
+* **%t** - thread name.
+* **%m** - message.
+* **%n** - line break.
+* **%d** - date time.
+
+```xml
+<!-- 2021-03-05 17:14:38.154 INFO [main] Hello there! -->
+<layout/>
+
+<!-- 2021-03-05 17:15:40.879 INFO 'com.epam.deltix.gflog.sample.ConfigSample' [main]: Hello there! -->
+<layout template="%d %p '%c' [%t]: %m%n"/>
+
+<!-- 2021-03-05 17:09:04.612 (my-user) INFO 'ConfigSample' [main]: Hello there! -->
+<layout template="%d (${user.name}) %p '%c{1}' [%t]: %m%n"/>
+
+<!-- 5 Mar 2021 17:26:42.990 INFO @ Hello there! -->
+<layout template="%d{d MMM yyyy HH:mm:ss.SSS} %p \0x40 %m%n"/>
+```
 
 
 ### Gelf
@@ -211,3 +230,36 @@ A message sample from the config above will be:
    "timestamp":1345.234567890
 }\0x00
 ```
+
+## Services
+
+### Async
+**Attribute** | **Default** | **Description**
+--------------| ----------- | -----------
+**factory**   | default | com.epam.deltix.gflog.core.service.AsyncLogServiceFactory
+**entryEncoding**           | ASCII | Which encoding to use. Values: ASCII, UTF-8.
+**entryInitialCapacity**    |   4K  | Initial entry size per thread.
+**entryMaxCapacity**        |  64K  | Max entry size per thread.
+**entryTruncationSuffix**   |   >>  | Truncation suffix to append when exceeding the max entry size.
+**bufferCapacity**          |   8M  | Ring buffer capacity in bytes. The ring buffer is used to pass messages to the background thread.
+**overflowStrategy**        |  WAIT | What to do if the ring buffer is full. Values: WAIT, DISCARD.
+
+Contains an optional **idleStrategy** element to specify how to idle when no messages to process:
+```xml
+<service entryEncoding="UTF-8" entryInitialCapacity="16K" entryMaxCapacity="128K" entryTruncationSuffix="TRNCTD>>" 
+    bufferCapacity="16M" overflowStrategy="DISCARD">
+   
+    <idle-strategy maxSpins="0" maxYields="10" minParkPeriod="1000" maxParkPeriod="100000"/>
+</service>
+```
+
+
+### Sync
+Good for testing to not mess up messages from different tests.
+**Attribute** | **Default** | **Description**
+--------------| ----------- | -----------
+**factory**   | com.epam.deltix.gflog.core.service.AsyncLogServiceFactory | com.epam.deltix.gflog.core.service.SyncLogServiceFactory
+**entryEncoding**           | ASCII | Which encoding to use. Values: ASCII, UTF-8.
+**entryInitialCapacity**    |   4K  | Initial entry size per thread.
+**entryMaxCapacity**        |  64K  | Max entry size per thread.
+**entryTruncationSuffix**   |   >>  | Truncation suffix to append when exceeding the max entry size.
