@@ -1,49 +1,186 @@
-### Simple XML config
+# XML Config
+
+This page describes xml config.
+
+## Structure
+
+The top element is **config**. It contains three types of optional elements:
+
+1. **appender** - describes how/where to write/stream/filter messages.
+1. **logger**   - describes a level filter and what appenders to use. 
+1. **service**  - describes how to route messages from loggers to appenders.
+
 ```xml
 <config>
     <appender name="console" factory="com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory"/>
-    <appender name="file" factory="com.epam.deltix.gflog.core.appender.DailyRollingFileAppenderFactory" file="./log.txt"/>
-
+   
     <logger>
         <appender-ref ref="console"/>
-        <appender-ref ref="file"/>
     </logger>
+
+    <service/>
 </config>
 ```
 
-### Advanced XML config
+### Appender
+**Attribute** | **Default** | **Required** | **Description**
+--------------| ----------- | ------------ | -----------
+**name**      |             |      Y       | Appender name.
+**factory**   |             |      Y       | Factory class to create an instance.
+**level**     |    TRACE    |      N       | Level filter. Values: TRACE, DEBUG, INFO, WARN, ERROR, FATAL.
+
+Usually contains the specific attributes and elements depending on the type. For instance:
+
 ```xml
-<config>
-    <appender name="consoleAppender" factory="com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory" bufferCapacity="1M">
-        <layout template="%d{d MMM HH:mm:ss.SSSSSSSSS} (${user.name}) %p '%c' [%t] %m%n" zoneId="UTC"/>
-    </appender>
-
-    <appender name="fileAppender" factory="com.epam.deltix.gflog.core.appender.DailyRollingFileAppenderFactory" file="./log.txt" bufferCapacity="8M" append="false" fileSuffixTemplate="-yyyy-MM-dd" zoneId="UTC"/>
-
-    <appender name="safeAppender" factory="com.epam.deltix.gflog.core.appender.SafeAppenderFactory">
-        <appender-ref ref="consoleAppender"/>
-        <appender-ref ref="fileAppender"/>
-    </appender>
-
-    <logger name="foo.bar" level="WARN">
-        <appender-ref ref="safeAppender"/>
-    </logger>
-
-    <logger>
-        <appender-ref ref="consoleAppender"/>
-        <appender-ref ref="fileAppender"/>
-    </logger>
-
-    <service entryEncoding="UTF-8" entryInitialCapacity="16K" entryMaxCapacity="128K" entryTruncationSuffix="TRNCTD>>" bufferCapacity="16M" overflowStrategy="DISCARD">
-        <idle-strategy maxSpins="0" maxYields="10" minParkPeriod="1000" maxParkPeriod="100000"/>
-    </service>
-</config>
+<appender name="file" factory="com.epam.deltix.gflog.core.appender.FileAppenderFactory" file="log.txt">
+    <layout template="%d %p '%c' [%t] %m%n"/>
+</appender>
 ```
 
-# Gray Log Integration
+### Logger
+**Attribute** | **Default** | **Description**
+--------------| ----------- | -----------
+**name**      |    ""       | Log name.
+**level**     |    INFO     | Level filter. Values: TRACE, DEBUG, INFO, WARN, ERROR, FATAL.
+
+Contains **appender-ref** element to select which appenders to use:
+
+```xml
+<logger level="DEBUG" name="my-logger">
+    <appender-ref ref="console"/>
+    <appender-ref ref="file"/>
+</logger>
+```
+
+### Service
+**Attribute** | **Default** | **Description**
+--------------| ----------- | -----------
+**factory**   | com.epam.deltix.gflog.core.service.AsyncLogServiceFactory | Factory class to create an instance.
+
+Contains the specific attributes and elements depending on the type. For instance:
+
+```xml
+<service entryEncoding="UTF-8">
+    <idle-strategy maxSpins="5"/>
+</service>
+```
+
+## Appenders
+
+### Console
+Writes messages to the console.
+
+**Attribute**        | **Default** | **Required** | **Description**
+---------------------| ----------- | ------------ | -----------
+**name**             |             |      Y       | Appender name.
+**factory**          |             |      Y       | com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory
+**level**            |    TRACE    |      N       | Level filter. Values: TRACE, DEBUG, INFO, WARN, ERROR, FATAL.
+**bufferCapacity**   |    2M       |      N       | Buffer capacity. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+**flushCapacity**    | **bufferCapacity***| N | Max size to flush at once. Window's default is 16K. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+**wrap**             |    false    |      N       | Uses a wrapper over the system stream. Otherwise tries to use the underlying FileChannel directly.
+**stderr**           |    false    |      N       | Uses the standard error stream instead of the standard output stream.
+
+Contains an optional **layout** element:
+
+```xml
+<appender name="console" factory="com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory" bufferCapacity="1M" stderr="true">
+    <layout template="%d (${user.name}) %p '%c' [%t]: %m%n"/>
+</appender>
+```
+
+### File
+Writes messages to a file.
+**Attribute**        | **Default** | **Required** | **Description**
+---------------------| ----------- | ------------ | -----------
+**name**             |             |      Y       | Appender name.
+**factory**          |             |      Y       | com.epam.deltix.gflog.core.appender.FileAppenderFactory
+**file**             |             |      Y       | File path to write to.
+**level**            |    TRACE    |      N       | Level filter. Values: TRACE, DEBUG, INFO, WARN, ERROR, FATAL.
+**append**           |    true     |      N       | Appends to the existing file or truncates it.
+**bufferCapacity**   |    2M       |      N       | Buffer capacity. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+**flushCapacity**    | **bufferCapacity** | N | Max size to flush at once. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+
+Contains an optional **layout** element:
+
+```xml
+<appender name="console" factory="com.epam.deltix.gflog.core.appender.FileAppenderFactory" file="my-log.log">
+    <layout template="%d (${user.name}) %p '%c' [%t]: %m%n"/>
+</appender>
+```
+
+### Daily Rolling File
+Writes messages to files. Starts a new file on daily basis or if the current file exceeds the configured size. Deletes old files if configured. 
+
+The file name pattern: **${directory}/${name}${suffix}${index}${extension}**. 
+
+For **file** "my-dir/my-file.log" and **fileSuffixTemplate** "-yyyy-MM-dd" it would be: "my-dir/my-file-2021-02-15.0.log".
+
+**Attribute**        | **Default** | **Required** | **Description**
+---------------------| ----------- | ------------ | -----------
+**name**             |             |      Y       | Appender name.
+**factory**          |             |      Y       | com.epam.deltix.gflog.core.appender.DailyRollingFileAppenderFactory
+**file**             |             |      Y       | File path to write to. Pattern: ${directory}/${name}${suffix}${index}${extension}.
+**fileSuffixTemplate** | -yyyy-MM-dd |      N     | File suffix template. Pattern: ${directory}/${name}${suffix}${index}${extension}.
+**level**            |    TRACE    |      N       | Level filter. Values: TRACE, DEBUG, INFO, WARN, ERROR, FATAL.
+**append**           |    true     |      N       | Appends to the existing file or truncates it.
+**maxFiles**         |    0        |      N       | Preserves only N last files and removes old ones. Enabled if positive.
+**maxFileSize**      |    0        |      N       | Triggers file rolling if the current file exceeds the specified size. Enabled if positive. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+**zoneId**           |    system   |      N       | Which time zone to use when rolling files.
+**bufferCapacity**   |    2M       |      N       | Buffer capacity. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+**flushCapacity**    | **bufferCapacity** | N | Max size to flush at once. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+
+Contains an optional **layout** element:
+
+```xml
+<appender name="file" factory="com.epam.deltix.gflog.core.appender.DailyRollingFileAppenderFactory"
+              file="gflog-sample/build/tmp/file.log" fileSuffixTemplate="_yyyy-MM-dd-HH-mm-ss"
+              maxFiles="2" maxFileSize="1KB"/>
+```
+
+### Tcp
+Sends messages through a TCP connection to a remote side.
+**Attribute**        | **Default** | **Required** | **Description**
+---------------------| ----------- | ------------ | -----------
+**name**             |             |      Y       | Appender name.
+**factory**          |             |      Y       | com.epam.deltix.gflog.core.appender.TcpAppenderFactory
+| **host**           |             |      Y       | Remote host.     
+| **port**           |             |      Y       | Remote port.    
+**level**            |    TRACE    |      N       | Level filter. Values: TRACE, DEBUG, INFO, WARN, ERROR, FATAL.
+**bufferCapacity**   |    2M       |      N       | Buffer capacity. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+**flushCapacity**    | **bufferCapacity**  |   N  | Max size to flush at once. Supports suffixes: k/kb/K/KB/m/mb/M/MB.
+| **connectTimeout**               |   5s  |   N  | Connect timeout on startup. Application threads can be blocked.
+| **reconnectInitialPeriod**       |   5s  |   N  | Reconnect period is reset to this value on a successful connection attempt.
+| **reconnectMaxPeriod**           |  10m  |   N  | Reconnect period is doubled gradually up to this value on each consequent failed connection attempt.
+| **sendTimeout**                  |   5s  |   N  | Disconnects after this period if a message can't be sent to socket because of backpressure.
+| **socketSendBufferCapacity**     |   2M  |   N  | Socket send buffer capacity. 0 is OS's default.
+| **socketReceiveBufferCapacity**  |    0  |   N  | Socket receive buffer capacity. 0 is OS's default.
+| **socketTcpNoDelay**             | false |   N  | Socket tcp no delay. true is to enable Nagle's algorithm.
+
+Contains an optional **layout** element:
+
+```xml
+<appender name="gelf" factory="com.epam.deltix.gflog.core.appender.TcpAppenderFactory"
+          host="localhost" port="5555" connectTimeout="1s" reconnectInitialPeriod="1ms" sendTimeout="1s">
+
+    <layout factory="com.epam.deltix.gflog.core.layout.GelfLayoutFactory">
+        <additional-fields>
+            <entry key="container" value="${container.name}"/>
+        </additional-fields>
+    </layout>
+</appender>
+```
+
+## Layouts
+
+### Template
+
+TODO:
+
+
+### Gelf
+
 You can stream log messages to Gray Log by using com.epam.deltix.gflog.core.layout.GelfLayout and com.epam.deltix.gflog.core.appender.TcpAppender.
 
-### Config
 You can use the following config sample to configure GF Log:
 ```xml
 <config>
@@ -61,8 +198,6 @@ You can use the following config sample to configure GF Log:
 
 </config>
 ```
-
-### Sample
 A message sample from the config above will be:
 ```json
 {  
@@ -75,56 +210,4 @@ A message sample from the config above will be:
    "_thread":"main",
    "timestamp":1345.234567890
 }\0x00
-```
-
-### Advanced
-**com.epam.deltix.gflog.core.appender.TcpAppenderFactory** has the following settings:
-
-| **Attribute** | **Required** | **Default**   | **Description** |
-|----------------------------------|---|-------| --------------- |
-| **host**                         | Y |     - | Remote host     |
-| **port**                         | Y |     - | Remote port     |
-| **connectTimeout**               | N |    5s | Connect timeout on startup. Application threads are blocked awaiting for the logger to be initialized |
-| **reconnectInitialPeriod**       | N |    5s | Reconnect period is reset to this value on a successful connection attempt |
-| **reconnectMaxPeriod**           | N |   10m | Reconnect period is doubled gradually up to this value on each consequent failed connection attempt |
-| **sendTimeout**                  | N |    5s | Disconnects after this period if a message can't be sent to socket because of backpressure |
-| **socketSendBufferCapacity**     | N |    2M | Socket send buffer capacity. 0 is OS's default |
-| **socketReceiveBufferCapacity**  | N |     0 | Socket receive buffer capacity. 0 is OS's default |
-| **socketTcpNoDelay**             | N | false | Socket tcp no delay. true is to enable Nagle's algorithm |
-
-**com.epam.deltix.gflog.core.layout.GelfLayoutFactory** has the following settings:
-
-| **Attribute** | **Requred** | **Default** | **Description** |
-| ------ | ------ | ------ | ------ |
-| **host** | N | local host | Host to use in GELF messages |
-
-
-You can use **additional-fields** element to send extra fields in GELF messages:
-```xml
-<additional-fields>
-    <entry key="container" value="MyContainer"/>
-    <entry key="app" value="MyApp"/>
-    <entry key="location" value="NY"/>
-</additional-fields>
-```
-
-# High/Low Resolution Clocks (Deprecated)
-
-You can place deltix:deltix-clock library on the classpath and use the following config to enable high (realtime) or
-low (realtime-coarse) clock:
-
-```xml
-<config>
-    <appender name="consoleAppender" factory="com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory">
-        <layout template="%d{yyyy-MM-dd HH:mm:ss.SSSSSSSSS} %p [%t] %m%n"/> 
-    </appender>
-   
-    <logger>
-        <appender-ref ref="fileAppender"/>
-    </logger>
-
-    <service>
-        <clock resolution="HIGH"/> 
-    </service>
-</config>
 ```
