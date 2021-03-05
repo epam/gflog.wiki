@@ -195,7 +195,6 @@ Contains an optional **layout** element:
 <layout template="%d{d MMM yyyy HH:mm:ss.SSS} %p \0x40 %m%n"/>
 ```
 
-
 ### Gelf
 
 You can stream log messages to Gray Log by using com.epam.deltix.gflog.core.layout.GelfLayout and com.epam.deltix.gflog.core.appender.TcpAppender.
@@ -253,12 +252,11 @@ Contains an optional **idleStrategy** element to specify how to idle when no mes
 </service>
 ```
 
-
 ### Sync
 Good for testing to not mess up messages from different tests.
 **Attribute** | **Default** | **Description**
 --------------| ----------- | -----------
-**factory**   | com.epam.deltix.gflog.core.service.AsyncLogServiceFactory | com.epam.deltix.gflog.core.service.SyncLogServiceFactory
+**factory**   | change to | com.epam.deltix.gflog.core.service.SyncLogServiceFactory
 **entryEncoding**           | ASCII | Which encoding to use. Values: ASCII, UTF-8.
 **entryInitialCapacity**    |   4K  | Initial entry size per thread.
 **entryMaxCapacity**        |  64K  | Max entry size per thread.
