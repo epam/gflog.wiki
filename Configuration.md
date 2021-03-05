@@ -1,180 +1,59 @@
-TODO: polish
+# Configuration
+This page describes how to configure **gflog**.
 
-# Implementation (gflog-core)
-
-### Default configuration
-Default configuration is initialized on the first use of gflog. The following order will be applied:
- * It tries to load the configuration from **gflog.config** property if specified.
- * It tries to load the configuration **gflog-test.xml** from the classpath if found.
- * It tries to load the configuration **gflog.xml** from the classpath if found.
- * It uses the default console configuration if any of the previous steps failed.
+## System Properties
 
 **Property**           | **Default** | **Description**
 ---------------------- | ----------- | -----------
-**gflog.config**       |             | Config to use by default. Use "classpath:" prefix to load config from classpath.
-**gflog.sync**         |    false    | Use sync log service in default console configuration. Used only if **gflog.config** is not specified.
+**gflog.config**       |             | Default config location. Use "classpath:" prefix to load a config from the classpath.
+**gflog.sync**         |    false    | Default log service in the default console configuration. Good for testing to not mess up log messages.
 
-### Programming configuration
-Use **com.epam.deltix.gflog.core.LogConfigurator** to configure/unconfigure gflog.
+## Implicit Configuration
 
-**Method**                                                         | **Description**
------------------------------------------------------------------- | -----------
-**void configure(String url)**                                     | Configures gflog from file. Uses system properties to substitute ${} in file. **Programmer is responsible for unconfiguring.**
-**void configure(String url, Properties properties)**              | Configures gflog from file. Uses properties to substitute ${} in file. **Programmer is responsible for unconfiguring.**
-**void configure(LogConfig config)**                               | Configures gflog from config DSL. **Programmer is responsible for unconfiguring.**
-**void configureWithShutdown(LogConfig config)**                   | The same as above. But adds shutdown hook to unconfigure gflog. Use it if you don't need to control gflog's lifecycle.
-**void unconfigure()**                                             | Unconfigures gflog.
+**gflog** uses the following algorithm to configure itself automatically on the first usage of LogFactory::get* methods:
+1. Loads the configuration from **gflog.config** system property if specified. Goes to 4 if fails.
+1. Loads **gflog-test.xml** configuration from the classpath if found. Goes to 4 if fails.
+1. Loads **gflog.xml** configuration from the classpath if found. Goes to 4 if fails.
+1. Uses the default console configuration.
 
-Use **com.epam.deltix.gflog.core.LogConfigFactory** to load configuration and modify it.
+## Explicit Configuration
 
-**Method**                                                         | **Description**
------------------------------------------------------------------- | -----------
-**LogConfig load(String url)**                                     | Loads configuration from file. Uses system properties to substitute ${substitution} in file.
-**LogConfig load(String url, Properties properties)**              | Loads configuration from file. Uses properties to substitute ${substitution} in file.
-
-Use **com.epam.deltix.gflog.core.LogConfig** to build configuration.
+**gflog** can be configured programmatically using the following API:
+1. LogConfigFactory - to load a configuration from file/classpath/stream.
+2. LogConfig - to create/change a configuration.
+3. LogConfigurator - to configure/unconfigure.
 
 ```java
-LogServiceFactory service = new AsyncLogServiceFactory();  // log service is responsible for all operations between logs and appenders
-Appender appender = new ConsoleAppenderFactory().create(); // appender is responsible for writing/storing/sending log messages
-Logger logger = new Logger(LogLevel.INFO, appender);       // logger is link between log and appenders
-
-LogConfig config = new LogConfig();
-config.setService(service);
-config.addAppender(appender);
-config.addLogger(logger);
-
-LogConfigurator.configureWithShutdown(config);
+LogConfig config = LogConfigFactory.load("classpath:gflog-sample.xml");
+        
+Logger logger = config.getLogger("my-logger");                        
+config.removeLogger(logger);       
+        
+LogConfigurator.configure(config);
 ```
 
-### Simple XML config
-```xml
-<config>
-    <appender name="consoleAppender" factory="com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory"/>
-    <appender name="fileAppender" factory="com.epam.deltix.gflog.core.appender.DailyRollingFileAppenderFactory" file="./log.txt"/>
+### Substitutions
+Pass a Properties instance to LogConfigurator::configure to use the properties as substitutions when loading a configuration from a xml file. System properties are used by default if called without.
 
-    <logger>
-        <appender-ref ref="consoleAppender"/>
-        <appender-ref ref="fileAppender"/>
-    </logger>
-</config>
+```java
+Properties properties = new Properties(System.getProperties());  
+properties.put("app.name", "my-app");                                         // use ${app.name} in a xml config
+        
+LogConfigurator.configure("/my-absolute-path/gflog-sample.xml", properties);
 ```
 
-### Advanced XML config
-```xml
-<config>
-    <appender name="consoleAppender" factory="com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory" bufferCapacity="1M">
-        <layout template="%d{d MMM HH:mm:ss.SSSSSSSSS} (${user.name}) %p '%c' [%t] %m%n" zoneId="UTC"/>
-    </appender>
+### Shutdown Hook
+Use LogConfigurator::configureWithShutdown to register a shutdown hook to automatically unconfigure **gflog**. But be aware that you can miss some log messages at the end because shutdown hooks are executed in parallel. So **gflog** can be unconfigured before some code logs messages. The best way to prevent this is to configure **gflog** without a shutdown hook and to register one shutdown hook which stops your application and then unconfigures **gflog**.
 
-    <appender name="fileAppender" factory="com.epam.deltix.gflog.core.appender.DailyRollingFileAppenderFactory" file="./log.txt" bufferCapacity="8M" append="false" fileSuffixTemplate="-yyyy-MM-dd" zoneId="UTC"/>
+```java
+ Runnable shutdownHook = () -> {
+    try {
+        myApplication.stop();
+    } finally {
+        LogConfigurator.unconfigure();
+    }
+};
 
-    <appender name="safeAppender" factory="com.epam.deltix.gflog.core.appender.SafeAppenderFactory">
-        <appender-ref ref="consoleAppender"/>
-        <appender-ref ref="fileAppender"/>
-    </appender>
-
-    <logger name="foo.bar" level="WARN">
-        <appender-ref ref="safeAppender"/>
-    </logger>
-
-    <logger>
-        <appender-ref ref="consoleAppender"/>
-        <appender-ref ref="fileAppender"/>
-    </logger>
-
-    <service entryEncoding="UTF-8" entryInitialCapacity="16K" entryMaxCapacity="128K" entryTruncationSuffix="TRNCTD>>" bufferCapacity="16M" overflowStrategy="DISCARD">
-        <idle-strategy maxSpins="0" maxYields="10" minParkPeriod="1000" maxParkPeriod="100000"/>
-    </service>
-</config>
+Thread threadToRunShutdownHook = new Thread(shutdownHook);
+Runtime.getRuntime().addShutdownHook(threadToRunShutdownHook);
 ```
-
-# Gray Log Integration
-You can stream log messages to Gray Log by using com.epam.deltix.gflog.core.layout.GelfLayout and com.epam.deltix.gflog.core.appender.TcpAppender.
-
-### Config
-You can use the following config sample to configure GF Log:
-```xml
-<config>
-    <appender name="gelf" factory="com.epam.deltix.gflog.core.appender.TcpAppenderFactory" host="10.10.87.126" port="11111">
-        <layout factory="com.epam.deltix.gflog.core.layout.GelfLayoutFactory">
-            <additional-fields>
-                <entry key="key" value="value"/>
-            </additional-fields>
-        </layout>
-    </appender>
-
-    <logger>
-        <appender-ref ref="gelf"/>
-    </logger>
-
-</config>
-```
-
-### Sample
-A message sample from the config above will be:
-```json
-{  
-   "version":"1.1",
-   "level":4,
-   "host":"localhost",
-   "_key":"value",
-   "short_message":"Hey there!",
-   "_logger":"java.util.Object",
-   "_thread":"main",
-   "timestamp":1345.234567890
-}\0x00
-```
-
-### Advanced
-**com.epam.deltix.gflog.core.appender.TcpAppenderFactory** has the following settings:
-
-| **Attribute** | **Required** | **Default**   | **Description** |
-|----------------------------------|---|-------| --------------- |
-| **host**                         | Y |     - | Remote host     |
-| **port**                         | Y |     - | Remote port     |
-| **connectTimeout**               | N |    5s | Connect timeout on startup. Application threads are blocked awaiting for the logger to be initialized |
-| **reconnectInitialPeriod**       | N |    5s | Reconnect period is reset to this value on a successful connection attempt |
-| **reconnectMaxPeriod**           | N |   10m | Reconnect period is doubled gradually up to this value on each consequent failed connection attempt |
-| **sendTimeout**                  | N |    5s | Disconnects after this period if a message can't be sent to socket because of backpressure |
-| **socketSendBufferCapacity**     | N |    2M | Socket send buffer capacity. 0 is OS's default |
-| **socketReceiveBufferCapacity**  | N |     0 | Socket receive buffer capacity. 0 is OS's default |
-| **socketTcpNoDelay**             | N | false | Socket tcp no delay. true is to enable Nagle's algorithm |
-
-**com.epam.deltix.gflog.core.layout.GelfLayoutFactory** has the following settings:
-
-| **Attribute** | **Requred** | **Default** | **Description** |
-| ------ | ------ | ------ | ------ |
-| **host** | N | local host | Host to use in GELF messages |
-
-
-You can use **additional-fields** element to send extra fields in GELF messages:
-```xml
-<additional-fields>
-    <entry key="container" value="MyContainer"/>
-    <entry key="app" value="MyApp"/>
-    <entry key="location" value="NY"/>
-</additional-fields>
-```
-
-# High/Low Resolution Clocks (Deprecated)
-
-You can place deltix:deltix-clock library on the classpath and use the following config to enable high (realtime) or
-low (realtime-coarse) clock:
-
-```xml
-<config>
-    <appender name="consoleAppender" factory="com.epam.deltix.gflog.core.appender.ConsoleAppenderFactory">
-        <layout template="%d{yyyy-MM-dd HH:mm:ss.SSSSSSSSS} %p [%t] %m%n"/> 
-    </appender>
-   
-    <logger>
-        <appender-ref ref="fileAppender"/>
-    </logger>
-
-    <service>
-        <clock resolution="HIGH"/> 
-    </service>
-</config>
-```
-
