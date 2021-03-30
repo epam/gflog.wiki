@@ -88,6 +88,11 @@ JMH is used to measure sustained throughput:
 * Threads: 1-6
 * Affinity: 2-7
 
+<p align="center">
+  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/throughput-noop.png" width="75%" height="75%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/throughput-file.png" width="75%" height="75%"/>
+</p>
+
 ## Latency
 The following code is used to measure service latency:
 * Warmup Duration: 1 min
@@ -98,10 +103,18 @@ The following code is used to measure service latency:
 * Threads: 5
 * Affinity: 2-6
 
+<p align="center">
+   <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/latency-file-99.png" width="75%" height="75%"/>
+   <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/latency-file-9999.png" width="75%" height="75%"/>
+</p>
+
 ## Memory
 JOL is used to measure memory footprint. JOL does not count off-heap memory and static roots. 
 For gflog 10 MB is added to the result. 8 MB is off-heap ring buffer. 2 MB is extra space in reserve.
 
+<p align="center">
+   <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/memory-noop.png" width="75%" height="75%"/>
+</p>
 
 ## Conclusion
 TODO:
