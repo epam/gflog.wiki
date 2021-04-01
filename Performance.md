@@ -1,14 +1,15 @@
 # Performance
 
-# WIP (Work in progress)
-
 # Intro
-Log4j is used to compare relative performance of gflog. For sanity's sake only one case is present here.
+How to measure a logging library performance? It is a good question. Here we are going to make a relative comparison with log4j well-known among java community. We will take one logger configuration for gflog and log4j and see how they perform from 3 different angles: sustained throughput, service latency and memory footprint. We will use log4j garbage-free mode and gflog almost-default configuration. For sanity's sake we will consider only one benchmark case with 5 params message. But you can always check out the [sources](https://github.com/epam/gflog/tree/main/gflog-benchmark/src/main/java/com/epam/deltix/gflog/benchmark) to change, build and run any benchmark, as well as the results to different benchmark cases tested on the same environment (you need to clone wiki and go to benchmark directory).
 
-## Setup
+## Environment
 
-The following software/hardware are used in benchmarks:
+Versions:
+* **gflog 3.0.1**
+* **log4j 2.14.0** with **disruptor 3.4.2**.
 
+Software/Hardware:
 * Java 11 (OpenJDK 11.0.10)
 * CentOS 7
 * Kernel Boot Parameters: isolcpus=2-7 nohz_full=2-7 rcu_nocbs=2-7
@@ -39,7 +40,7 @@ The following gflog config is used in all benchmarks:
 
 The basic idea is not to change gflog defaults to provide optimal performance out of the box. 
 So only one changed setting is entry encoding. ASCII encoding is default one and a subset of UTF-8 encoding.
-It is changed to compare apple-to-apple, though only ASCII characters are used in benchmarks.
+It is changed to make a apple-to-apple comparison, though only ASCII characters are used in benchmarks.
 
 The following log4j config is used in benchmarks:
 ```xml
@@ -71,7 +72,9 @@ log4j2.enable.threadlocals=true
 log4j2.enable.direct.encoders=true
 ```
 
-The following benchmark settings are used:
+Here we use the same log4j configuration which is used [here](https://logging.apache.org/log4j/2.x/performance.html).
+
+Benchmark case:
 * Logger Name (30 chars): "123456789012345678901234567890"
 * Thread Name (23 chars): "12345678901234567890123"
 * Log Message (52 chars): "Some array: [string,c,1234567,12345678901234,string]"
@@ -88,9 +91,13 @@ JMH is used to measure sustained throughput:
 * Threads: 1-6
 * Affinity: 2-7
 
+<p align="center">
+  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/throughput-noop.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/throughput-file.svg" width="90%" height="90%"/>
+</p>
 
 ## Latency
-The following code is used to measure service latency:
+The following [code](https://github.com/epam/gflog/blob/main/gflog-benchmark/src/main/java/com/epam/deltix/gflog/benchmark/util/LatencyBenchmarkRunner.java) is used to measure service latency:
 * Warmup Duration: 1 min
 * Measurement Duration: 3 min
 * Thread Interval: 50 us
@@ -99,10 +106,18 @@ The following code is used to measure service latency:
 * Threads: 5
 * Affinity: 2-6
 
+<p align="center">
+  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/latency-file-99.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/latency-file-9999.svg" width="90%" height="90%"/>
+</p>
+
 ## Memory
 JOL is used to measure memory footprint. JOL does not count off-heap memory and static roots. 
 For gflog 10 MB is added to the result. 8 MB is off-heap ring buffer. 2 MB is extra space in reserve.
 
+<p align="center">
+  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/memory-noop.svg" width="90%" height="90%"/>
+</p>
 
 ## Conclusion
-TODO:
+
