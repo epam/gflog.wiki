@@ -34,7 +34,7 @@ gflog config:
 ```xml
 <config>
     <appender name="noop" factory="com.epam.deltix.gflog.benchmark.util.NoOpAppenderFactory"/>
-    <!-- noop or file (see the value in a chart's bracket)-->
+    <!-- noop or file (see the value in chart's brackets)-->
     <appender name="file" factory="com.epam.deltix.gflog.core.appender.FileAppenderFactory" file="${temp-file}">
         <layout template="%d %p '%c' [%t] %m%n"/>
     </appender>
@@ -58,7 +58,7 @@ log4j config:
     <Appenders>
         <Null name="noop">
         </Null>
-        <!-- noop or file (see the value in a chart's bracket)-->
+        <!-- noop or file (see the value in chart's brackets)-->
         <File name="file" fileName="${sys:temp-file}" immediateFlush="false">
             <PatternLayout pattern="%d %p '%c' [%t] %m%n"/>
         </File>
