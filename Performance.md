@@ -30,7 +30,7 @@ Versions:
 * **gflog 3.0.1**
 * **log4j 2.14.0, disruptor 3.4.2**.
 
-gflog config:
+**gflog config:**
 ```xml
 <config>
     <appender name="noop" factory="com.epam.deltix.gflog.benchmark.util.NoOpAppenderFactory"/>
@@ -52,7 +52,7 @@ The basic idea is not to change gflog defaults to provide optimal performance ou
 So only one changed setting is entry encoding. ASCII encoding is default one and a subset of UTF-8 encoding.
 It is changed to make an apple-to-apple comparison, though only ASCII characters are used in benchmarks.
 
-log4j config:
+**log4j config:**
 ```xml
 <Configuration name="Benchmark" status="info">
     <Appenders>
@@ -73,7 +73,7 @@ log4j config:
 </Configuration>
 ```
 
-log4j system properties:
+**log4j system properties:**
 ```properties
 Log4jContextSelector=org.apache.logging.log4j.core.async.AsyncLoggerContextSelector
 AsyncLogger.RingBufferSize=262144
@@ -150,7 +150,7 @@ It is run to traverse object reachability graph from a logger instance after log
 * 9%  - a message with the length from 0 to 500
 * 1%  - a message with the length from 0 to 1000
 
-gflog top 5 (java 11/before)
+**gflog top 5 (java 11/before)**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
@@ -161,7 +161,7 @@ gflog top 5 (java 11/before)
 | 916            |                           72     |              65952     |   java.lang.reflect.Field
 | **23801**      |                            -     |             **1592992**|   **(total)**
 
-gflog top 5 (java 11/after)
+**gflog top 5 (java 11/after)**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
@@ -172,7 +172,7 @@ gflog top 5 (java 11/after)
 | 1977           |                           37     |              74192     |   java.lang.Object[]
 | **24788**      |                            -     |             **1638136**|   **(total)**
 
-log4j top 7 (java 11/before)
+**log4j top 7 (java 11/before)**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
@@ -185,7 +185,7 @@ log4j top 7 (java 11/before)
 | 5475           |                             24   |                131400  |   java.lang.String
 | **1603392**    |                            -     |            **89951328**|   **(total)**
 
-log4j top 7 (java 11/after)
+**log4j top 7 (java 11/after)**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
