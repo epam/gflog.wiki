@@ -1,0 +1,6 @@
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry5Args                   noop       UTF-8  thrpt   15     15320698.611 ±    282093.772  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry5Args                   file       UTF-8  thrpt   15      3434009.439 ±    118204.539  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template5Args                noop       UTF-8  thrpt   15      9434695.961 ±    870652.907  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template5Args                file       UTF-8  thrpt   15      2998247.670 ±    173547.230  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log5Args                     noop         N/A  thrpt   15      4304273.727 ±     48201.665  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log5Args                     file         N/A  thrpt   15      1386889.768 ±      7187.492  ops/s

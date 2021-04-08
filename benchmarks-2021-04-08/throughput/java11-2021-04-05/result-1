@@ -1,0 +1,4005 @@
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 0.00% complete, ETA 04:12:00
+# Fork: 1 of 3
+# Warmup Iteration   1: 1620937046.769 ops/s
+# Warmup Iteration   2: 1662670280.630 ops/s
+Iteration   1: 1665826884.307 ops/s
+Iteration   2: 1660730940.348 ops/s
+Iteration   3: 1667185865.984 ops/s
+Iteration   4: 1666237277.302 ops/s
+Iteration   5: 1670900511.170 ops/s
+
+# Run progress: 0.46% complete, ETA 04:23:54
+# Fork: 2 of 3
+# Warmup Iteration   1: 1674382055.118 ops/s
+# Warmup Iteration   2: 1692658366.031 ops/s
+Iteration   1: 1673918154.897 ops/s
+Iteration   2: 1672636121.950 ops/s
+Iteration   3: 1687557463.235 ops/s
+Iteration   4: 1680639131.971 ops/s
+Iteration   5: 1685891505.656 ops/s
+
+# Run progress: 0.93% complete, ETA 04:22:34
+# Fork: 3 of 3
+# Warmup Iteration   1: 1678170123.858 ops/s
+# Warmup Iteration   2: 1696315736.093 ops/s
+Iteration   1: 1686764549.301 ops/s
+Iteration   2: 1692236506.364 ops/s
+Iteration   3: 1696729425.527 ops/s
+Iteration   4: 1684389611.964 ops/s
+Iteration   5: 1684021517.366 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline":
+  1678377697.823 ±(99.9%) 11652853.873 ops/s [Average]
+  (min, avg, max) = (1660730940.348, 1678377697.823, 1696729425.527), stdev = 10900086.744
+  CI (99.9%): [1666724843.950, 1690030551.696] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 1.39% complete, ETA 04:21:19
+# Fork: 1 of 3
+# Warmup Iteration   1: 1676324575.951 ops/s
+# Warmup Iteration   2: 1684234727.067 ops/s
+Iteration   1: 1688871038.104 ops/s
+Iteration   2: 1679142625.859 ops/s
+Iteration   3: 1688455061.594 ops/s
+Iteration   4: 1683951204.667 ops/s
+Iteration   5: 1702637843.868 ops/s
+
+# Run progress: 1.85% complete, ETA 04:20:04
+# Fork: 2 of 3
+# Warmup Iteration   1: 1699535766.523 ops/s
+# Warmup Iteration   2: 1705949310.811 ops/s
+Iteration   1: 1695957999.578 ops/s
+Iteration   2: 1693167453.034 ops/s
+Iteration   3: 1691543156.471 ops/s
+Iteration   4: 1692151108.750 ops/s
+Iteration   5: 1698283133.550 ops/s
+
+# Run progress: 2.31% complete, ETA 04:18:50
+# Fork: 3 of 3
+# Warmup Iteration   1: 1683560214.084 ops/s
+# Warmup Iteration   2: 1706671481.800 ops/s
+Iteration   1: 1707805961.987 ops/s
+Iteration   2: 1703106473.446 ops/s
+Iteration   3: 1701799031.625 ops/s
+Iteration   4: 1691727581.103 ops/s
+Iteration   5: 1690604022.017 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline":
+  1693946913.043 ±(99.9%) 8264739.847 ops/s [Average]
+  (min, avg, max) = (1679142625.859, 1693946913.043, 1707805961.987), stdev = 7730842.782
+  CI (99.9%): [1685682173.196, 1702211652.891] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 2.78% complete, ETA 04:17:34
+# Fork: 1 of 3
+# Warmup Iteration   1: 1683990897.871 ops/s
+# Warmup Iteration   2: 1705829093.479 ops/s
+Iteration   1: 1698019052.526 ops/s
+Iteration   2: 1701966098.126 ops/s
+Iteration   3: 1695628508.345 ops/s
+Iteration   4: 1692331451.307 ops/s
+Iteration   5: 1701942401.381 ops/s
+
+# Run progress: 3.24% complete, ETA 04:16:21
+# Fork: 2 of 3
+# Warmup Iteration   1: 1697670752.739 ops/s
+# Warmup Iteration   2: 1709134298.050 ops/s
+Iteration   1: 1701512369.649 ops/s
+Iteration   2: 1704022519.415 ops/s
+Iteration   3: 1708832613.416 ops/s
+Iteration   4: 1699535216.023 ops/s
+Iteration   5: 1699109879.206 ops/s
+
+# Run progress: 3.70% complete, ETA 04:15:07
+# Fork: 3 of 3
+# Warmup Iteration   1: 1704393480.786 ops/s
+# Warmup Iteration   2: 1708808537.824 ops/s
+Iteration   1: 1692386083.527 ops/s
+Iteration   2: 1690404531.190 ops/s
+Iteration   3: 1693403490.839 ops/s
+Iteration   4: 1696173337.557 ops/s
+Iteration   5: 1688489567.609 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline":
+  1697583808.008 ±(99.9%) 5993913.631 ops/s [Average]
+  (min, avg, max) = (1688489567.609, 1697583808.008, 1708832613.416), stdev = 5606710.530
+  CI (99.9%): [1691589894.377, 1703577721.639] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 4.17% complete, ETA 04:13:53
+# Fork: 1 of 3
+# Warmup Iteration   1: 1668162772.857 ops/s
+# Warmup Iteration   2: 1683859886.186 ops/s
+Iteration   1: 1659415290.013 ops/s
+Iteration   2: 1679304825.686 ops/s
+Iteration   3: 1685783812.092 ops/s
+Iteration   4: 1673874974.157 ops/s
+Iteration   5: 1679718310.184 ops/s
+
+# Run progress: 4.63% complete, ETA 04:12:40
+# Fork: 2 of 3
+# Warmup Iteration   1: 1662701777.868 ops/s
+# Warmup Iteration   2: 1674419861.877 ops/s
+Iteration   1: 1672320098.915 ops/s
+Iteration   2: 1688660775.927 ops/s
+Iteration   3: 1677590863.206 ops/s
+Iteration   4: 1690545061.674 ops/s
+Iteration   5: 1686701121.113 ops/s
+
+# Run progress: 5.09% complete, ETA 04:11:26
+# Fork: 3 of 3
+# Warmup Iteration   1: 1672378694.422 ops/s
+# Warmup Iteration   2: 1690591592.974 ops/s
+Iteration   1: 1682438505.031 ops/s
+Iteration   2: 1688690623.503 ops/s
+Iteration   3: 1696173255.422 ops/s
+Iteration   4: 1689429814.858 ops/s
+Iteration   5: 1683534512.939 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.baseline":
+  1682278789.648 ±(99.9%) 9721681.655 ops/s [Average]
+  (min, avg, max) = (1659415290.013, 1682278789.648, 1696173255.422), stdev = 9093667.053
+  CI (99.9%): [1672557107.993, 1692000471.304] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 5.56% complete, ETA 04:10:13
+# Fork: 1 of 3
+# Warmup Iteration   1: 14056916.016 ops/s
+# Warmup Iteration   2: 14176110.539 ops/s
+Iteration   1: 14565798.399 ops/s
+Iteration   2: 14595940.270 ops/s
+Iteration   3: 14560765.853 ops/s
+Iteration   4: 14446103.045 ops/s
+Iteration   5: 14474055.270 ops/s
+
+# Run progress: 6.02% complete, ETA 04:09:00
+# Fork: 2 of 3
+# Warmup Iteration   1: 13528897.831 ops/s
+# Warmup Iteration   2: 13665797.931 ops/s
+Iteration   1: 14054783.616 ops/s
+Iteration   2: 14058885.175 ops/s
+Iteration   3: 14058362.030 ops/s
+Iteration   4: 14077223.016 ops/s
+Iteration   5: 14124404.581 ops/s
+
+# Run progress: 6.48% complete, ETA 04:07:47
+# Fork: 3 of 3
+# Warmup Iteration   1: 13568704.877 ops/s
+# Warmup Iteration   2: 13673402.950 ops/s
+Iteration   1: 14104251.301 ops/s
+Iteration   2: 14115544.711 ops/s
+Iteration   3: 14064488.385 ops/s
+Iteration   4: 14147763.381 ops/s
+Iteration   5: 14103586.226 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg":
+  14236797.017 ±(99.9%) 232931.787 ops/s [Average]
+  (min, avg, max) = (14054783.616, 14236797.017, 14595940.270), stdev = 217884.538
+  CI (99.9%): [14003865.230, 14469728.804] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 6.94% complete, ETA 04:06:33
+# Fork: 1 of 3
+# Warmup Iteration   1: 13280886.139 ops/s
+# Warmup Iteration   2: 13460651.086 ops/s
+Iteration   1: 13559748.105 ops/s
+Iteration   2: 13502078.575 ops/s
+Iteration   3: 13391671.354 ops/s
+Iteration   4: 13542829.874 ops/s
+Iteration   5: 13353675.987 ops/s
+
+# Run progress: 7.41% complete, ETA 04:05:21
+# Fork: 2 of 3
+# Warmup Iteration   1: 14052697.150 ops/s
+# Warmup Iteration   2: 14121851.098 ops/s
+Iteration   1: 14358162.693 ops/s
+Iteration   2: 14484375.098 ops/s
+Iteration   3: 14452922.460 ops/s
+Iteration   4: 14430860.803 ops/s
+Iteration   5: 14463554.904 ops/s
+
+# Run progress: 7.87% complete, ETA 04:04:06
+# Fork: 3 of 3
+# Warmup Iteration   1: 13607120.188 ops/s
+# Warmup Iteration   2: 13576427.004 ops/s
+Iteration   1: 13460845.916 ops/s
+Iteration   2: 13902394.250 ops/s
+Iteration   3: 13863000.350 ops/s
+Iteration   4: 13850020.760 ops/s
+Iteration   5: 13786815.147 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg":
+  13893530.418 ±(99.9%) 462828.752 ops/s [Average]
+  (min, avg, max) = (13353675.987, 13893530.418, 14484375.098), stdev = 432930.302
+  CI (99.9%): [13430701.666, 14356359.170] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 8.33% complete, ETA 04:02:53
+# Fork: 1 of 3
+# Warmup Iteration   1: 3494682.721 ops/s
+# Warmup Iteration   2: 3579755.182 ops/s
+Iteration   1: 3651012.058 ops/s
+Iteration   2: 3655968.551 ops/s
+Iteration   3: 3642705.361 ops/s
+Iteration   4: 3626460.701 ops/s
+Iteration   5: 3611860.948 ops/s
+
+# Run progress: 8.80% complete, ETA 04:02:00
+# Fork: 2 of 3
+# Warmup Iteration   1: 3563900.904 ops/s
+# Warmup Iteration   2: 3640924.565 ops/s
+Iteration   1: 3645658.841 ops/s
+Iteration   2: 3637566.631 ops/s
+Iteration   3: 3643399.324 ops/s
+Iteration   4: 3655694.367 ops/s
+Iteration   5: 3643907.279 ops/s
+
+# Run progress: 9.26% complete, ETA 04:01:05
+# Fork: 3 of 3
+# Warmup Iteration   1: 3365753.332 ops/s
+# Warmup Iteration   2: 3423514.898 ops/s
+Iteration   1: 3436498.304 ops/s
+Iteration   2: 3434541.207 ops/s
+Iteration   3: 3423646.451 ops/s
+Iteration   4: 3406421.252 ops/s
+Iteration   5: 3422313.402 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg":
+  3569176.979 ±(99.9%) 113862.621 ops/s [Average]
+  (min, avg, max) = (3406421.252, 3569176.979, 3655968.551), stdev = 106507.167
+  CI (99.9%): [3455314.357, 3683039.600] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 9.72% complete, ETA 04:00:06
+# Fork: 1 of 3
+# Warmup Iteration   1: 3470131.313 ops/s
+# Warmup Iteration   2: 3562090.633 ops/s
+Iteration   1: 3353136.191 ops/s
+Iteration   2: 3566774.980 ops/s
+Iteration   3: 3614879.519 ops/s
+Iteration   4: 3598202.172 ops/s
+Iteration   5: 3617106.409 ops/s
+
+# Run progress: 10.19% complete, ETA 03:59:06
+# Fork: 2 of 3
+# Warmup Iteration   1: 3604218.847 ops/s
+# Warmup Iteration   2: 3682950.163 ops/s
+Iteration   1: 3687893.308 ops/s
+Iteration   2: 3710758.090 ops/s
+Iteration   3: 3686281.737 ops/s
+Iteration   4: 3694733.828 ops/s
+Iteration   5: 3683140.584 ops/s
+
+# Run progress: 10.65% complete, ETA 03:58:06
+# Fork: 3 of 3
+# Warmup Iteration   1: 3153742.701 ops/s
+# Warmup Iteration   2: 3193169.620 ops/s
+Iteration   1: 3194353.205 ops/s
+Iteration   2: 3192866.643 ops/s
+Iteration   3: 3184557.228 ops/s
+Iteration   4: 3142559.280 ops/s
+Iteration   5: 3150931.149 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry0Arg":
+  3471878.288 ±(99.9%) 251281.844 ops/s [Average]
+  (min, avg, max) = (3142559.280, 3471878.288, 3710758.090), stdev = 235049.193
+  CI (99.9%): [3220596.444, 3723160.132] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 11.11% complete, ETA 03:57:04
+# Fork: 1 of 3
+# Warmup Iteration   1: 4678465.389 ops/s
+# Warmup Iteration   2: 4758974.333 ops/s
+Iteration   1: 4936543.555 ops/s
+Iteration   2: 4912107.805 ops/s
+Iteration   3: 4942096.350 ops/s
+Iteration   4: 4985267.496 ops/s
+Iteration   5: 4946561.333 ops/s
+
+# Run progress: 11.57% complete, ETA 03:55:46
+# Fork: 2 of 3
+# Warmup Iteration   1: 4835180.104 ops/s
+# Warmup Iteration   2: 4974327.149 ops/s
+Iteration   1: 5100047.695 ops/s
+Iteration   2: 5057075.274 ops/s
+Iteration   3: 5067844.991 ops/s
+Iteration   4: 5089189.990 ops/s
+Iteration   5: 5059732.479 ops/s
+
+# Run progress: 12.04% complete, ETA 03:54:28
+# Fork: 3 of 3
+# Warmup Iteration   1: 4976084.512 ops/s
+# Warmup Iteration   2: 4894589.120 ops/s
+Iteration   1: 4987507.302 ops/s
+Iteration   2: 5023151.768 ops/s
+Iteration   3: 5064323.451 ops/s
+Iteration   4: 5056803.758 ops/s
+Iteration   5: 5029619.531 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args":
+  5017191.519 ±(99.9%) 65198.027 ops/s [Average]
+  (min, avg, max) = (4912107.805, 5017191.519, 5100047.695), stdev = 60986.275
+  CI (99.9%): [4951993.492, 5082389.546] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 12.50% complete, ETA 03:53:11
+# Fork: 1 of 3
+# Warmup Iteration   1: 4160269.596 ops/s
+# Warmup Iteration   2: 4174557.090 ops/s
+Iteration   1: 4236923.759 ops/s
+Iteration   2: 4269432.550 ops/s
+Iteration   3: 4247744.709 ops/s
+Iteration   4: 4278403.884 ops/s
+Iteration   5: 4290075.325 ops/s
+
+# Run progress: 12.96% complete, ETA 03:51:54
+# Fork: 2 of 3
+# Warmup Iteration   1: 4198367.416 ops/s
+# Warmup Iteration   2: 4234815.098 ops/s
+Iteration   1: 4231077.035 ops/s
+Iteration   2: 4227615.185 ops/s
+Iteration   3: 4280104.396 ops/s
+Iteration   4: 4274481.734 ops/s
+Iteration   5: 4263768.857 ops/s
+
+# Run progress: 13.43% complete, ETA 03:50:38
+# Fork: 3 of 3
+# Warmup Iteration   1: 4209293.412 ops/s
+# Warmup Iteration   2: 4221303.877 ops/s
+Iteration   1: 4253749.954 ops/s
+Iteration   2: 4271272.622 ops/s
+Iteration   3: 4245081.886 ops/s
+Iteration   4: 4277451.669 ops/s
+Iteration   5: 4290201.299 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args":
+  4262492.324 ±(99.9%) 22206.266 ops/s [Average]
+  (min, avg, max) = (4227615.185, 4262492.324, 4290201.299), stdev = 20771.755
+  CI (99.9%): [4240286.059, 4284698.590] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 13.89% complete, ETA 03:49:22
+# Fork: 1 of 3
+# Warmup Iteration   1: 3110915.664 ops/s
+# Warmup Iteration   2: 3011127.191 ops/s
+Iteration   1: 2927568.746 ops/s
+Iteration   2: 2946055.163 ops/s
+Iteration   3: 2934172.524 ops/s
+Iteration   4: 2939830.855 ops/s
+Iteration   5: 2947116.971 ops/s
+
+# Run progress: 14.35% complete, ETA 03:48:17
+# Fork: 2 of 3
+# Warmup Iteration   1: 3023594.972 ops/s
+# Warmup Iteration   2: 3124665.305 ops/s
+Iteration   1: 2941957.524 ops/s
+Iteration   2: 2917086.719 ops/s
+Iteration   3: 2936625.301 ops/s
+Iteration   4: 2902409.031 ops/s
+Iteration   5: 2928181.311 ops/s
+
+# Run progress: 14.81% complete, ETA 03:47:13
+# Fork: 3 of 3
+# Warmup Iteration   1: 2959650.385 ops/s
+# Warmup Iteration   2: 3045653.703 ops/s
+Iteration   1: 3057200.764 ops/s
+Iteration   2: 2978817.967 ops/s
+Iteration   3: 2896604.331 ops/s
+Iteration   4: 2942204.755 ops/s
+Iteration   5: 2940138.910 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args":
+  2942398.058 ±(99.9%) 39809.823 ops/s [Average]
+  (min, avg, max) = (2896604.331, 2942398.058, 3057200.764), stdev = 37238.133
+  CI (99.9%): [2902588.235, 2982207.881] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 15.28% complete, ETA 03:46:09
+# Fork: 1 of 3
+# Warmup Iteration   1: 2900666.529 ops/s
+# Warmup Iteration   2: 3036802.374 ops/s
+Iteration   1: 3036751.901 ops/s
+Iteration   2: 3039361.346 ops/s
+Iteration   3: 3042239.656 ops/s
+Iteration   4: 2864732.800 ops/s
+Iteration   5: 2929385.934 ops/s
+
+# Run progress: 15.74% complete, ETA 03:45:04
+# Fork: 2 of 3
+# Warmup Iteration   1: 2892672.266 ops/s
+# Warmup Iteration   2: 2999731.199 ops/s
+Iteration   1: 3029582.226 ops/s
+Iteration   2: 3001075.408 ops/s
+Iteration   3: 2997505.901 ops/s
+Iteration   4: 3005834.032 ops/s
+Iteration   5: 2894482.700 ops/s
+
+# Run progress: 16.20% complete, ETA 03:43:58
+# Fork: 3 of 3
+# Warmup Iteration   1: 2758196.172 ops/s
+# Warmup Iteration   2: 2955519.002 ops/s
+Iteration   1: 2945643.825 ops/s
+Iteration   2: 2937083.490 ops/s
+Iteration   3: 2926108.528 ops/s
+Iteration   4: 2891111.580 ops/s
+Iteration   5: 2900801.832 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry10Args":
+  2962780.077 ±(99.9%) 65968.397 ops/s [Average]
+  (min, avg, max) = (2864732.800, 2962780.077, 3042239.656), stdev = 61706.879
+  CI (99.9%): [2896811.681, 3028748.474] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 16.67% complete, ETA 03:42:50
+# Fork: 1 of 3
+# Warmup Iteration   1: 12358794.336 ops/s
+# Warmup Iteration   2: 12432675.063 ops/s
+Iteration   1: 12643866.856 ops/s
+Iteration   2: 12483609.434 ops/s
+Iteration   3: 12458357.911 ops/s
+Iteration   4: 12462721.933 ops/s
+Iteration   5: 12452364.833 ops/s
+
+# Run progress: 17.13% complete, ETA 03:41:33
+# Fork: 2 of 3
+# Warmup Iteration   1: 12045461.103 ops/s
+# Warmup Iteration   2: 12206969.845 ops/s
+Iteration   1: 12195971.015 ops/s
+Iteration   2: 12275273.274 ops/s
+Iteration   3: 12323102.511 ops/s
+Iteration   4: 12325343.063 ops/s
+Iteration   5: 12302018.854 ops/s
+
+# Run progress: 17.59% complete, ETA 03:40:15
+# Fork: 3 of 3
+# Warmup Iteration   1: 11838143.425 ops/s
+# Warmup Iteration   2: 12074708.448 ops/s
+Iteration   1: 12059750.579 ops/s
+Iteration   2: 12056695.098 ops/s
+Iteration   3: 11910374.133 ops/s
+Iteration   4: 11989146.665 ops/s
+Iteration   5: 12010146.452 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg":
+  12263249.507 ±(99.9%) 233600.381 ops/s [Average]
+  (min, avg, max) = (11910374.133, 12263249.507, 12643866.856), stdev = 218509.941
+  CI (99.9%): [12029649.127, 12496849.888] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 18.06% complete, ETA 03:38:58
+# Fork: 1 of 3
+# Warmup Iteration   1: 11246709.257 ops/s
+# Warmup Iteration   2: 11246127.813 ops/s
+Iteration   1: 11341634.561 ops/s
+Iteration   2: 11305335.911 ops/s
+Iteration   3: 11495897.852 ops/s
+Iteration   4: 11592083.298 ops/s
+Iteration   5: 11601914.125 ops/s
+
+# Run progress: 18.52% complete, ETA 03:37:41
+# Fork: 2 of 3
+# Warmup Iteration   1: 11986560.545 ops/s
+# Warmup Iteration   2: 12193124.208 ops/s
+Iteration   1: 12306003.956 ops/s
+Iteration   2: 12342364.016 ops/s
+Iteration   3: 12395227.754 ops/s
+Iteration   4: 12391303.091 ops/s
+Iteration   5: 12435364.514 ops/s
+
+# Run progress: 18.98% complete, ETA 03:36:25
+# Fork: 3 of 3
+# Warmup Iteration   1: 11462084.730 ops/s
+# Warmup Iteration   2: 11873646.380 ops/s
+Iteration   1: 12148366.870 ops/s
+Iteration   2: 12137788.767 ops/s
+Iteration   3: 12174766.526 ops/s
+Iteration   4: 12285669.348 ops/s
+Iteration   5: 12250067.319 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg":
+  12013585.861 ±(99.9%) 444255.147 ops/s [Average]
+  (min, avg, max) = (11305335.911, 12013585.861, 12435364.514), stdev = 415556.540
+  CI (99.9%): [11569330.714, 12457841.007] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 19.44% complete, ETA 03:35:08
+# Fork: 1 of 3
+# Warmup Iteration   1: 3225689.291 ops/s
+# Warmup Iteration   2: 3318682.764 ops/s
+Iteration   1: 3274916.737 ops/s
+Iteration   2: 3325532.644 ops/s
+Iteration   3: 3304351.839 ops/s
+Iteration   4: 3305870.104 ops/s
+Iteration   5: 3291333.648 ops/s
+
+# Run progress: 19.91% complete, ETA 03:33:59
+# Fork: 2 of 3
+# Warmup Iteration   1: 3411337.116 ops/s
+# Warmup Iteration   2: 3484305.178 ops/s
+Iteration   1: 3486645.029 ops/s
+Iteration   2: 3449828.580 ops/s
+Iteration   3: 3428719.821 ops/s
+Iteration   4: 3440783.940 ops/s
+Iteration   5: 3453337.987 ops/s
+
+# Run progress: 20.37% complete, ETA 03:32:50
+# Fork: 3 of 3
+# Warmup Iteration   1: 3206419.921 ops/s
+# Warmup Iteration   2: 3254787.382 ops/s
+Iteration   1: 3270787.521 ops/s
+Iteration   2: 3262079.362 ops/s
+Iteration   3: 3257697.580 ops/s
+Iteration   4: 3241252.992 ops/s
+Iteration   5: 3260466.942 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg":
+  3336906.982 ±(99.9%) 93574.018 ops/s [Average]
+  (min, avg, max) = (3241252.992, 3336906.982, 3486645.029), stdev = 87529.195
+  CI (99.9%): [3243332.963, 3430481.000] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 20.83% complete, ETA 03:31:41
+# Fork: 1 of 3
+# Warmup Iteration   1: 3207849.590 ops/s
+# Warmup Iteration   2: 3314613.245 ops/s
+Iteration   1: 3539313.945 ops/s
+Iteration   2: 3626907.683 ops/s
+Iteration   3: 3607335.533 ops/s
+Iteration   4: 3596292.231 ops/s
+Iteration   5: 3585061.108 ops/s
+
+# Run progress: 21.30% complete, ETA 03:30:31
+# Fork: 2 of 3
+# Warmup Iteration   1: 3219333.985 ops/s
+# Warmup Iteration   2: 3273528.783 ops/s
+Iteration   1: 3255418.998 ops/s
+Iteration   2: 3182437.853 ops/s
+Iteration   3: 3200906.940 ops/s
+Iteration   4: 3199232.066 ops/s
+Iteration   5: 3204959.179 ops/s
+
+# Run progress: 21.76% complete, ETA 03:29:21
+# Fork: 3 of 3
+# Warmup Iteration   1: 3464608.442 ops/s
+# Warmup Iteration   2: 3612218.090 ops/s
+Iteration   1: 3605995.624 ops/s
+Iteration   2: 3632069.137 ops/s
+Iteration   3: 3601760.494 ops/s
+Iteration   4: 3567513.114 ops/s
+Iteration   5: 3604717.553 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry1Arg":
+  3467328.097 ±(99.9%) 204414.917 ops/s [Average]
+  (min, avg, max) = (3182437.853, 3467328.097, 3632069.137), stdev = 191209.840
+  CI (99.9%): [3262913.180, 3671743.014] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 22.22% complete, ETA 03:28:11
+# Fork: 1 of 3
+# Warmup Iteration   1: 6986482.579 ops/s
+# Warmup Iteration   2: 7296343.292 ops/s
+Iteration   1: 7597407.526 ops/s
+Iteration   2: 7705143.215 ops/s
+Iteration   3: 7756429.292 ops/s
+Iteration   4: 7802386.987 ops/s
+Iteration   5: 7819157.704 ops/s
+
+# Run progress: 22.69% complete, ETA 03:26:54
+# Fork: 2 of 3
+# Warmup Iteration   1: 7001917.517 ops/s
+# Warmup Iteration   2: 7207616.358 ops/s
+Iteration   1: 7447608.368 ops/s
+Iteration   2: 7454602.217 ops/s
+Iteration   3: 7486847.217 ops/s
+Iteration   4: 7417899.802 ops/s
+Iteration   5: 7479627.766 ops/s
+
+# Run progress: 23.15% complete, ETA 03:25:37
+# Fork: 3 of 3
+# Warmup Iteration   1: 6346294.612 ops/s
+# Warmup Iteration   2: 6444653.213 ops/s
+Iteration   1: 6562155.159 ops/s
+Iteration   2: 6654997.509 ops/s
+Iteration   3: 6560662.710 ops/s
+Iteration   4: 6549789.281 ops/s
+Iteration   5: 6550330.530 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args":
+  7256336.352 ±(99.9%) 550547.065 ops/s [Average]
+  (min, avg, max) = (6549789.281, 7256336.352, 7819157.704), stdev = 514982.066
+  CI (99.9%): [6705789.287, 7806883.417] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 23.61% complete, ETA 03:24:20
+# Fork: 1 of 3
+# Warmup Iteration   1: 6315037.197 ops/s
+# Warmup Iteration   2: 6385986.946 ops/s
+Iteration   1: 6551612.736 ops/s
+Iteration   2: 6538643.432 ops/s
+Iteration   3: 6603555.149 ops/s
+Iteration   4: 6637121.379 ops/s
+Iteration   5: 6638181.979 ops/s
+
+# Run progress: 24.07% complete, ETA 03:23:03
+# Fork: 2 of 3
+# Warmup Iteration   1: 6681284.198 ops/s
+# Warmup Iteration   2: 6484925.108 ops/s
+Iteration   1: 6528168.078 ops/s
+Iteration   2: 6542286.750 ops/s
+Iteration   3: 6520373.136 ops/s
+Iteration   4: 6554391.226 ops/s
+Iteration   5: 6601639.196 ops/s
+
+# Run progress: 24.54% complete, ETA 03:21:48
+# Fork: 3 of 3
+# Warmup Iteration   1: 6578295.465 ops/s
+# Warmup Iteration   2: 6707509.148 ops/s
+Iteration   1: 6895063.869 ops/s
+Iteration   2: 6902440.967 ops/s
+Iteration   3: 6823680.263 ops/s
+Iteration   4: 6826747.913 ops/s
+Iteration   5: 6892576.032 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args":
+  6670432.140 ±(99.9%) 160877.398 ops/s [Average]
+  (min, avg, max) = (6520373.136, 6670432.140, 6902440.967), stdev = 150484.818
+  CI (99.9%): [6509554.743, 6831309.538] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 25.00% complete, ETA 03:20:31
+# Fork: 1 of 3
+# Warmup Iteration   1: 3348423.613 ops/s
+# Warmup Iteration   2: 3480852.784 ops/s
+Iteration   1: 3492241.492 ops/s
+Iteration   2: 3436429.799 ops/s
+Iteration   3: 3443107.402 ops/s
+Iteration   4: 3439439.552 ops/s
+Iteration   5: 3420670.040 ops/s
+
+# Run progress: 25.46% complete, ETA 03:19:21
+# Fork: 2 of 3
+# Warmup Iteration   1: 3008714.618 ops/s
+# Warmup Iteration   2: 3081929.321 ops/s
+Iteration   1: 3045666.590 ops/s
+Iteration   2: 3042023.226 ops/s
+Iteration   3: 3022298.651 ops/s
+Iteration   4: 3017328.897 ops/s
+Iteration   5: 3008651.119 ops/s
+
+# Run progress: 25.93% complete, ETA 03:18:11
+# Fork: 3 of 3
+# Warmup Iteration   1: 3001810.545 ops/s
+# Warmup Iteration   2: 3083431.522 ops/s
+Iteration   1: 3045144.645 ops/s
+Iteration   2: 3001677.813 ops/s
+Iteration   3: 3024523.857 ops/s
+Iteration   4: 3023920.494 ops/s
+Iteration   5: 3019828.731 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args":
+  3165530.154 ±(99.9%) 220672.932 ops/s [Average]
+  (min, avg, max) = (3001677.813, 3165530.154, 3492241.492), stdev = 206417.597
+  CI (99.9%): [2944857.222, 3386203.086] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 26.39% complete, ETA 03:17:00
+# Fork: 1 of 3
+# Warmup Iteration   1: 3115100.736 ops/s
+# Warmup Iteration   2: 3230344.326 ops/s
+Iteration   1: 3320884.052 ops/s
+Iteration   2: 3337985.089 ops/s
+Iteration   3: 3352867.412 ops/s
+Iteration   4: 3347724.863 ops/s
+Iteration   5: 3331934.941 ops/s
+
+# Run progress: 26.85% complete, ETA 03:15:49
+# Fork: 2 of 3
+# Warmup Iteration   1: 2860960.775 ops/s
+# Warmup Iteration   2: 2943594.708 ops/s
+Iteration   1: 2965977.336 ops/s
+Iteration   2: 2964685.653 ops/s
+Iteration   3: 2961166.715 ops/s
+Iteration   4: 2945299.204 ops/s
+Iteration   5: 2971698.037 ops/s
+
+# Run progress: 27.31% complete, ETA 03:14:38
+# Fork: 3 of 3
+# Warmup Iteration   1: 3108951.947 ops/s
+# Warmup Iteration   2: 3195540.434 ops/s
+Iteration   1: 3160253.406 ops/s
+Iteration   2: 3149919.577 ops/s
+Iteration   3: 3144549.755 ops/s
+Iteration   4: 3156492.745 ops/s
+Iteration   5: 3173727.330 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entry5Args":
+  3152344.408 ±(99.9%) 170501.335 ops/s [Average]
+  (min, avg, max) = (2945299.204, 3152344.408, 3352867.412), stdev = 159487.055
+  CI (99.9%): [2981843.072, 3322845.743] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 27.78% complete, ETA 03:13:27
+# Fork: 1 of 3
+# Warmup Iteration   1: 443720.726 ops/s
+# Warmup Iteration   2: 453024.832 ops/s
+Iteration   1: 454203.270 ops/s
+Iteration   2: 450794.873 ops/s
+Iteration   3: 455112.747 ops/s
+Iteration   4: 454038.381 ops/s
+Iteration   5: 453813.749 ops/s
+
+# Run progress: 28.24% complete, ETA 03:12:10
+# Fork: 2 of 3
+# Warmup Iteration   1: 442279.664 ops/s
+# Warmup Iteration   2: 449403.347 ops/s
+Iteration   1: 453165.292 ops/s
+Iteration   2: 449790.143 ops/s
+Iteration   3: 452370.689 ops/s
+Iteration   4: 453888.756 ops/s
+Iteration   5: 450869.130 ops/s
+
+# Run progress: 28.70% complete, ETA 03:10:54
+# Fork: 3 of 3
+# Warmup Iteration   1: 439359.030 ops/s
+# Warmup Iteration   2: 450976.367 ops/s
+Iteration   1: 451257.503 ops/s
+Iteration   2: 446367.437 ops/s
+Iteration   3: 448438.349 ops/s
+Iteration   4: 453449.451 ops/s
+Iteration   5: 452546.230 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException":
+  452007.067 ±(99.9%) 2587.711 ops/s [Average]
+  (min, avg, max) = (446367.437, 452007.067, 455112.747), stdev = 2420.546
+  CI (99.9%): [449419.356, 454594.777] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 29.17% complete, ETA 03:09:38
+# Fork: 1 of 3
+# Warmup Iteration   1: 271804.556 ops/s
+# Warmup Iteration   2: 276304.690 ops/s
+Iteration   1: 276642.495 ops/s
+Iteration   2: 277456.919 ops/s
+Iteration   3: 275671.763 ops/s
+Iteration   4: 275193.475 ops/s
+Iteration   5: 278732.384 ops/s
+
+# Run progress: 29.63% complete, ETA 03:08:22
+# Fork: 2 of 3
+# Warmup Iteration   1: 275438.037 ops/s
+# Warmup Iteration   2: 282576.306 ops/s
+Iteration   1: 280327.041 ops/s
+Iteration   2: 282694.901 ops/s
+Iteration   3: 282988.791 ops/s
+Iteration   4: 283710.933 ops/s
+Iteration   5: 283266.536 ops/s
+
+# Run progress: 30.09% complete, ETA 03:07:06
+# Fork: 3 of 3
+# Warmup Iteration   1: 271689.551 ops/s
+# Warmup Iteration   2: 279030.624 ops/s
+Iteration   1: 279333.080 ops/s
+Iteration   2: 280429.528 ops/s
+Iteration   3: 278150.487 ops/s
+Iteration   4: 280349.315 ops/s
+Iteration   5: 280100.606 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException":
+  279669.884 ±(99.9%) 2920.405 ops/s [Average]
+  (min, avg, max) = (275193.475, 279669.884, 283710.933), stdev = 2731.749
+  CI (99.9%): [276749.478, 282590.289] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 30.56% complete, ETA 03:05:50
+# Fork: 1 of 3
+# Warmup Iteration   1: 263096.954 ops/s
+# Warmup Iteration   2: 232393.331 ops/s
+Iteration   1: 233399.748 ops/s
+Iteration   2: 233760.443 ops/s
+Iteration   3: 233536.457 ops/s
+Iteration   4: 233125.992 ops/s
+Iteration   5: 233561.412 ops/s
+
+# Run progress: 31.02% complete, ETA 03:04:39
+# Fork: 2 of 3
+# Warmup Iteration   1: 262120.730 ops/s
+# Warmup Iteration   2: 234085.925 ops/s
+Iteration   1: 233177.435 ops/s
+Iteration   2: 234274.893 ops/s
+Iteration   3: 229085.975 ops/s
+Iteration   4: 232451.446 ops/s
+Iteration   5: 233746.858 ops/s
+
+# Run progress: 31.48% complete, ETA 03:03:28
+# Fork: 3 of 3
+# Warmup Iteration   1: 261277.207 ops/s
+# Warmup Iteration   2: 221627.203 ops/s
+Iteration   1: 233006.229 ops/s
+Iteration   2: 233205.790 ops/s
+Iteration   3: 233959.452 ops/s
+Iteration   4: 234091.486 ops/s
+Iteration   5: 233439.235 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException":
+  233188.190 ±(99.9%) 1309.577 ops/s [Average]
+  (min, avg, max) = (229085.975, 233188.190, 234274.893), stdev = 1224.979
+  CI (99.9%): [231878.613, 234497.767] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 31.94% complete, ETA 03:02:16
+# Fork: 1 of 3
+# Warmup Iteration   1: 204890.639 ops/s
+# Warmup Iteration   2: 209531.690 ops/s
+Iteration   1: 208570.479 ops/s
+Iteration   2: 207503.834 ops/s
+Iteration   3: 206442.227 ops/s
+Iteration   4: 207172.368 ops/s
+Iteration   5: 207548.854 ops/s
+
+# Run progress: 32.41% complete, ETA 03:01:05
+# Fork: 2 of 3
+# Warmup Iteration   1: 206181.357 ops/s
+# Warmup Iteration   2: 213087.602 ops/s
+Iteration   1: 214963.084 ops/s
+Iteration   2: 211961.983 ops/s
+Iteration   3: 210300.040 ops/s
+Iteration   4: 210523.760 ops/s
+Iteration   5: 211863.772 ops/s
+
+# Run progress: 32.87% complete, ETA 02:59:52
+# Fork: 3 of 3
+# Warmup Iteration   1: 208289.111 ops/s
+# Warmup Iteration   2: 214228.437 ops/s
+Iteration   1: 211873.479 ops/s
+Iteration   2: 211023.895 ops/s
+Iteration   3: 212761.063 ops/s
+Iteration   4: 209948.729 ops/s
+Iteration   5: 214398.947 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryCachedException":
+  210457.101 ±(99.9%) 2794.442 ops/s [Average]
+  (min, avg, max) = (206442.227, 210457.101, 214963.084), stdev = 2613.923
+  CI (99.9%): [207662.658, 213251.543] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 33.33% complete, ETA 02:58:41
+# Fork: 1 of 3
+# Warmup Iteration   1: 69904.199 ops/s
+# Warmup Iteration   2: 71920.588 ops/s
+Iteration   1: 72027.074 ops/s
+Iteration   2: 72533.832 ops/s
+Iteration   3: 72158.249 ops/s
+Iteration   4: 72332.146 ops/s
+Iteration   5: 72869.654 ops/s
+
+# Run progress: 33.80% complete, ETA 02:57:25
+# Fork: 2 of 3
+# Warmup Iteration   1: 69976.486 ops/s
+# Warmup Iteration   2: 71942.714 ops/s
+Iteration   1: 71772.655 ops/s
+Iteration   2: 72001.852 ops/s
+Iteration   3: 72205.682 ops/s
+Iteration   4: 72453.866 ops/s
+Iteration   5: 72768.235 ops/s
+
+# Run progress: 34.26% complete, ETA 02:56:09
+# Fork: 3 of 3
+# Warmup Iteration   1: 70089.918 ops/s
+# Warmup Iteration   2: 72175.198 ops/s
+Iteration   1: 72245.235 ops/s
+Iteration   2: 72155.330 ops/s
+Iteration   3: 72326.577 ops/s
+Iteration   4: 71887.536 ops/s
+Iteration   5: 72086.765 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException":
+  72254.979 ±(99.9%) 326.198 ops/s [Average]
+  (min, avg, max) = (71772.655, 72254.979, 72869.654), stdev = 305.126
+  CI (99.9%): [71928.781, 72581.177] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 34.72% complete, ETA 02:54:53
+# Fork: 1 of 3
+# Warmup Iteration   1: 60044.930 ops/s
+# Warmup Iteration   2: 61936.857 ops/s
+Iteration   1: 61978.767 ops/s
+Iteration   2: 62004.497 ops/s
+Iteration   3: 61788.069 ops/s
+Iteration   4: 61982.908 ops/s
+Iteration   5: 61669.979 ops/s
+
+# Run progress: 35.19% complete, ETA 02:53:37
+# Fork: 2 of 3
+# Warmup Iteration   1: 60628.585 ops/s
+# Warmup Iteration   2: 62695.262 ops/s
+Iteration   1: 62671.566 ops/s
+Iteration   2: 63127.899 ops/s
+Iteration   3: 62602.772 ops/s
+Iteration   4: 62630.981 ops/s
+Iteration   5: 62490.012 ops/s
+
+# Run progress: 35.65% complete, ETA 02:52:21
+# Fork: 3 of 3
+# Warmup Iteration   1: 60226.138 ops/s
+# Warmup Iteration   2: 61908.367 ops/s
+Iteration   1: 62037.429 ops/s
+Iteration   2: 61769.201 ops/s
+Iteration   3: 62387.546 ops/s
+Iteration   4: 62501.395 ops/s
+Iteration   5: 62342.064 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException":
+  62265.672 ±(99.9%) 442.068 ops/s [Average]
+  (min, avg, max) = (61669.979, 62265.672, 63127.899), stdev = 413.510
+  CI (99.9%): [61823.605, 62707.740] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 36.11% complete, ETA 02:51:06
+# Fork: 1 of 3
+# Warmup Iteration   1: 61054.984 ops/s
+# Warmup Iteration   2: 62970.468 ops/s
+Iteration   1: 63038.457 ops/s
+Iteration   2: 63196.943 ops/s
+Iteration   3: 63435.454 ops/s
+Iteration   4: 63208.774 ops/s
+Iteration   5: 63149.983 ops/s
+
+# Run progress: 36.57% complete, ETA 02:49:53
+# Fork: 2 of 3
+# Warmup Iteration   1: 61106.916 ops/s
+# Warmup Iteration   2: 63551.422 ops/s
+Iteration   1: 63521.248 ops/s
+Iteration   2: 62841.287 ops/s
+Iteration   3: 63242.950 ops/s
+Iteration   4: 63481.570 ops/s
+Iteration   5: 63702.053 ops/s
+
+# Run progress: 37.04% complete, ETA 02:48:40
+# Fork: 3 of 3
+# Warmup Iteration   1: 60732.360 ops/s
+# Warmup Iteration   2: 62795.324 ops/s
+Iteration   1: 62017.191 ops/s
+Iteration   2: 62612.932 ops/s
+Iteration   3: 62895.709 ops/s
+Iteration   4: 63260.460 ops/s
+Iteration   5: 62344.075 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException":
+  63063.272 ±(99.9%) 490.014 ops/s [Average]
+  (min, avg, max) = (62017.191, 63063.272, 63702.053), stdev = 458.359
+  CI (99.9%): [62573.258, 63553.286] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 37.50% complete, ETA 02:47:27
+# Fork: 1 of 3
+# Warmup Iteration   1: 53407.189 ops/s
+# Warmup Iteration   2: 55126.174 ops/s
+Iteration   1: 55242.687 ops/s
+Iteration   2: 55081.888 ops/s
+Iteration   3: 55026.806 ops/s
+Iteration   4: 55216.361 ops/s
+Iteration   5: 55085.595 ops/s
+
+# Run progress: 37.96% complete, ETA 02:46:14
+# Fork: 2 of 3
+# Warmup Iteration   1: 53378.292 ops/s
+# Warmup Iteration   2: 55283.458 ops/s
+Iteration   1: 55057.574 ops/s
+Iteration   2: 55279.544 ops/s
+Iteration   3: 55955.227 ops/s
+Iteration   4: 56009.666 ops/s
+Iteration   5: 55544.460 ops/s
+
+# Run progress: 38.43% complete, ETA 02:45:01
+# Fork: 3 of 3
+# Warmup Iteration   1: 53699.797 ops/s
+# Warmup Iteration   2: 55485.817 ops/s
+Iteration   1: 54915.296 ops/s
+Iteration   2: 54940.213 ops/s
+Iteration   3: 55334.576 ops/s
+Iteration   4: 54849.189 ops/s
+Iteration   5: 54961.366 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.entryException":
+  55233.363 ±(99.9%) 379.080 ops/s [Average]
+  (min, avg, max) = (54849.189, 55233.363, 56009.666), stdev = 354.592
+  CI (99.9%): [54854.284, 55612.443] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 38.89% complete, ETA 02:43:48
+# Fork: 1 of 3
+# Warmup Iteration   1: 11582013.260 ops/s
+# Warmup Iteration   2: 12058353.510 ops/s
+Iteration   1: 12286433.897 ops/s
+Iteration   2: 12247628.767 ops/s
+Iteration   3: 12264214.574 ops/s
+Iteration   4: 12307537.590 ops/s
+Iteration   5: 12328827.160 ops/s
+
+# Run progress: 39.35% complete, ETA 02:42:32
+# Fork: 2 of 3
+# Warmup Iteration   1: 12404773.242 ops/s
+# Warmup Iteration   2: 13298389.567 ops/s
+Iteration   1: 13381397.046 ops/s
+Iteration   2: 13357712.374 ops/s
+Iteration   3: 13399268.878 ops/s
+Iteration   4: 13327880.370 ops/s
+Iteration   5: 13354781.242 ops/s
+
+# Run progress: 39.81% complete, ETA 02:41:16
+# Fork: 3 of 3
+# Warmup Iteration   1: 13192054.759 ops/s
+# Warmup Iteration   2: 13567207.139 ops/s
+Iteration   1: 13638182.326 ops/s
+Iteration   2: 13490354.930 ops/s
+Iteration   3: 13558687.694 ops/s
+Iteration   4: 13493286.202 ops/s
+Iteration   5: 13652606.532 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg":
+  13072586.639 ±(99.9%) 623551.369 ops/s [Average]
+  (min, avg, max) = (12247628.767, 13072586.639, 13652606.532), stdev = 583270.337
+  CI (99.9%): [12449035.270, 13696138.008] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 40.28% complete, ETA 02:40:01
+# Fork: 1 of 3
+# Warmup Iteration   1: 12145534.892 ops/s
+# Warmup Iteration   2: 12950865.503 ops/s
+Iteration   1: 13141345.567 ops/s
+Iteration   2: 13252719.057 ops/s
+Iteration   3: 13195509.220 ops/s
+Iteration   4: 13229503.918 ops/s
+Iteration   5: 13227960.836 ops/s
+
+# Run progress: 40.74% complete, ETA 02:38:45
+# Fork: 2 of 3
+# Warmup Iteration   1: 12200770.759 ops/s
+# Warmup Iteration   2: 13000463.532 ops/s
+Iteration   1: 13236974.725 ops/s
+Iteration   2: 13290393.923 ops/s
+Iteration   3: 13344003.818 ops/s
+Iteration   4: 13274852.595 ops/s
+Iteration   5: 13343040.762 ops/s
+
+# Run progress: 41.20% complete, ETA 02:37:29
+# Fork: 3 of 3
+# Warmup Iteration   1: 12933254.002 ops/s
+# Warmup Iteration   2: 13136068.515 ops/s
+Iteration   1: 13231443.361 ops/s
+Iteration   2: 13307247.999 ops/s
+Iteration   3: 13215664.842 ops/s
+Iteration   4: 13347689.745 ops/s
+Iteration   5: 13296766.003 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg":
+  13262341.092 ±(99.9%) 63790.712 ops/s [Average]
+  (min, avg, max) = (13141345.567, 13262341.092, 13347689.745), stdev = 59669.872
+  CI (99.9%): [13198550.379, 13326131.804] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 41.67% complete, ETA 02:36:14
+# Fork: 1 of 3
+# Warmup Iteration   1: 3109181.696 ops/s
+# Warmup Iteration   2: 3139390.263 ops/s
+Iteration   1: 3135927.655 ops/s
+Iteration   2: 3126134.164 ops/s
+Iteration   3: 3077322.472 ops/s
+Iteration   4: 3067803.343 ops/s
+Iteration   5: 3072527.956 ops/s
+
+# Run progress: 42.13% complete, ETA 02:35:01
+# Fork: 2 of 3
+# Warmup Iteration   1: 3441613.060 ops/s
+# Warmup Iteration   2: 3499003.189 ops/s
+Iteration   1: 3263607.951 ops/s
+Iteration   2: 3466968.951 ops/s
+Iteration   3: 3537798.476 ops/s
+Iteration   4: 3536955.952 ops/s
+Iteration   5: 3531487.851 ops/s
+
+# Run progress: 42.59% complete, ETA 02:33:48
+# Fork: 3 of 3
+# Warmup Iteration   1: 3271761.271 ops/s
+# Warmup Iteration   2: 3334017.753 ops/s
+Iteration   1: 3320690.889 ops/s
+Iteration   2: 3310512.299 ops/s
+Iteration   3: 3292374.093 ops/s
+Iteration   4: 3294961.919 ops/s
+Iteration   5: 3295478.254 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg":
+  3288703.482 ±(99.9%) 182190.617 ops/s [Average]
+  (min, avg, max) = (3067803.343, 3288703.482, 3537798.476), stdev = 170421.216
+  CI (99.9%): [3106512.865, 3470894.099] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 43.06% complete, ETA 02:32:35
+# Fork: 1 of 3
+# Warmup Iteration   1: 2749340.339 ops/s
+# Warmup Iteration   2: 2794154.799 ops/s
+Iteration   1: 2766247.324 ops/s
+Iteration   2: 2772086.995 ops/s
+Iteration   3: 2753474.598 ops/s
+Iteration   4: 2757233.241 ops/s
+Iteration   5: 2742186.505 ops/s
+
+# Run progress: 43.52% complete, ETA 02:31:22
+# Fork: 2 of 3
+# Warmup Iteration   1: 3091152.856 ops/s
+# Warmup Iteration   2: 3121822.360 ops/s
+Iteration   1: 3146594.001 ops/s
+Iteration   2: 3158805.115 ops/s
+Iteration   3: 3143840.131 ops/s
+Iteration   4: 3117395.972 ops/s
+Iteration   5: 3117712.645 ops/s
+
+# Run progress: 43.98% complete, ETA 02:30:08
+# Fork: 3 of 3
+# Warmup Iteration   1: 3064667.879 ops/s
+# Warmup Iteration   2: 3096262.222 ops/s
+Iteration   1: 3124997.465 ops/s
+Iteration   2: 3131987.196 ops/s
+Iteration   3: 3115771.135 ops/s
+Iteration   4: 3101211.470 ops/s
+Iteration   5: 3109668.126 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template0Arg":
+  3003947.461 ±(99.9%) 192999.589 ops/s [Average]
+  (min, avg, max) = (2742186.505, 3003947.461, 3158805.115), stdev = 180531.936
+  CI (99.9%): [2810947.872, 3196947.051] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 44.44% complete, ETA 02:28:55
+# Fork: 1 of 3
+# Warmup Iteration   1: 2887361.457 ops/s
+# Warmup Iteration   2: 2975856.670 ops/s
+Iteration   1: 3014289.533 ops/s
+Iteration   2: 3048231.745 ops/s
+Iteration   3: 3031327.501 ops/s
+Iteration   4: 3035852.784 ops/s
+Iteration   5: 3056321.860 ops/s
+
+# Run progress: 44.91% complete, ETA 02:27:40
+# Fork: 2 of 3
+# Warmup Iteration   1: 2942694.054 ops/s
+# Warmup Iteration   2: 3067751.059 ops/s
+Iteration   1: 3112823.350 ops/s
+Iteration   2: 3118138.114 ops/s
+Iteration   3: 3099524.488 ops/s
+Iteration   4: 3072992.806 ops/s
+Iteration   5: 3075409.491 ops/s
+
+# Run progress: 45.37% complete, ETA 02:26:24
+# Fork: 3 of 3
+# Warmup Iteration   1: 2903026.405 ops/s
+# Warmup Iteration   2: 3046074.497 ops/s
+Iteration   1: 3043132.752 ops/s
+Iteration   2: 3041569.475 ops/s
+Iteration   3: 3050643.313 ops/s
+Iteration   4: 3079918.481 ops/s
+Iteration   5: 3094526.003 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args":
+  3064980.113 ±(99.9%) 33459.535 ops/s [Average]
+  (min, avg, max) = (3014289.533, 3064980.113, 3118138.114), stdev = 31298.070
+  CI (99.9%): [3031520.578, 3098439.648] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 45.83% complete, ETA 02:25:09
+# Fork: 1 of 3
+# Warmup Iteration   1: 2427472.599 ops/s
+# Warmup Iteration   2: 2543558.679 ops/s
+Iteration   1: 2568472.391 ops/s
+Iteration   2: 2553169.687 ops/s
+Iteration   3: 2523690.020 ops/s
+Iteration   4: 2551475.879 ops/s
+Iteration   5: 2527233.154 ops/s
+
+# Run progress: 46.30% complete, ETA 02:23:53
+# Fork: 2 of 3
+# Warmup Iteration   1: 2429164.677 ops/s
+# Warmup Iteration   2: 2645600.396 ops/s
+Iteration   1: 2663096.066 ops/s
+Iteration   2: 2656439.629 ops/s
+Iteration   3: 2657465.900 ops/s
+Iteration   4: 2657105.104 ops/s
+Iteration   5: 2682982.125 ops/s
+
+# Run progress: 46.76% complete, ETA 02:22:38
+# Fork: 3 of 3
+# Warmup Iteration   1: 2539530.641 ops/s
+# Warmup Iteration   2: 2610248.941 ops/s
+Iteration   1: 2604902.152 ops/s
+Iteration   2: 2610256.763 ops/s
+Iteration   3: 2622470.078 ops/s
+Iteration   4: 2616410.822 ops/s
+Iteration   5: 2637978.531 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args":
+  2608876.553 ±(99.9%) 56018.100 ops/s [Average]
+  (min, avg, max) = (2523690.020, 2608876.553, 2682982.125), stdev = 52399.366
+  CI (99.9%): [2552858.453, 2664894.653] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 47.22% complete, ETA 02:21:22
+# Fork: 1 of 3
+# Warmup Iteration   1: 2939154.261 ops/s
+# Warmup Iteration   2: 2965950.947 ops/s
+Iteration   1: 3052594.476 ops/s
+Iteration   2: 3017717.598 ops/s
+Iteration   3: 3024169.774 ops/s
+Iteration   4: 2898719.277 ops/s
+Iteration   5: 2925582.649 ops/s
+
+# Run progress: 47.69% complete, ETA 02:20:09
+# Fork: 2 of 3
+# Warmup Iteration   1: 2910140.779 ops/s
+# Warmup Iteration   2: 3039558.813 ops/s
+Iteration   1: 3035578.084 ops/s
+Iteration   2: 3068409.998 ops/s
+Iteration   3: 2884896.683 ops/s
+Iteration   4: 2923242.070 ops/s
+Iteration   5: 2929829.487 ops/s
+
+# Run progress: 48.15% complete, ETA 02:18:56
+# Fork: 3 of 3
+# Warmup Iteration   1: 2956431.416 ops/s
+# Warmup Iteration   2: 3033988.696 ops/s
+Iteration   1: 2894614.140 ops/s
+Iteration   2: 2928086.708 ops/s
+Iteration   3: 2931526.569 ops/s
+Iteration   4: 2934398.838 ops/s
+Iteration   5: 2928682.051 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args":
+  2958536.560 ±(99.9%) 66418.332 ops/s [Average]
+  (min, avg, max) = (2884896.683, 2958536.560, 3068409.998), stdev = 62127.749
+  CI (99.9%): [2892118.228, 3024954.892] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 48.61% complete, ETA 02:17:43
+# Fork: 1 of 3
+# Warmup Iteration   1: 2545952.142 ops/s
+# Warmup Iteration   2: 2578944.823 ops/s
+Iteration   1: 2594114.563 ops/s
+Iteration   2: 2598809.015 ops/s
+Iteration   3: 2597539.631 ops/s
+Iteration   4: 2602131.488 ops/s
+Iteration   5: 2631845.962 ops/s
+
+# Run progress: 49.07% complete, ETA 02:16:31
+# Fork: 2 of 3
+# Warmup Iteration   1: 2492496.547 ops/s
+# Warmup Iteration   2: 2557844.370 ops/s
+Iteration   1: 2549542.652 ops/s
+Iteration   2: 2571443.105 ops/s
+Iteration   3: 2576774.797 ops/s
+Iteration   4: 2590568.699 ops/s
+Iteration   5: 2553154.775 ops/s
+
+# Run progress: 49.54% complete, ETA 02:15:17
+# Fork: 3 of 3
+# Warmup Iteration   1: 2485070.136 ops/s
+# Warmup Iteration   2: 2559950.365 ops/s
+Iteration   1: 2602637.675 ops/s
+Iteration   2: 2577379.316 ops/s
+Iteration   3: 2588062.376 ops/s
+Iteration   4: 2573797.648 ops/s
+Iteration   5: 2566522.231 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template10Args":
+  2584954.929 ±(99.9%) 22711.052 ops/s [Average]
+  (min, avg, max) = (2549542.652, 2584954.929, 2631845.962), stdev = 21243.932
+  CI (99.9%): [2562243.877, 2607665.980] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 50.00% complete, ETA 02:14:05
+# Fork: 1 of 3
+# Warmup Iteration   1: 9624595.518 ops/s
+# Warmup Iteration   2: 9859296.005 ops/s
+Iteration   1: 10169289.195 ops/s
+Iteration   2: 10137128.557 ops/s
+Iteration   3: 10059288.440 ops/s
+Iteration   4: 10167872.812 ops/s
+Iteration   5: 10161551.441 ops/s
+
+# Run progress: 50.46% complete, ETA 02:12:49
+# Fork: 2 of 3
+# Warmup Iteration   1: 10132198.401 ops/s
+# Warmup Iteration   2: 10152552.027 ops/s
+Iteration   1: 10568662.687 ops/s
+Iteration   2: 10612139.412 ops/s
+Iteration   3: 10668875.001 ops/s
+Iteration   4: 10624292.058 ops/s
+Iteration   5: 10598055.534 ops/s
+
+# Run progress: 50.93% complete, ETA 02:11:34
+# Fork: 3 of 3
+# Warmup Iteration   1: 10166611.497 ops/s
+# Warmup Iteration   2: 10199136.471 ops/s
+Iteration   1: 10494766.705 ops/s
+Iteration   2: 10605486.860 ops/s
+Iteration   3: 10621565.931 ops/s
+Iteration   4: 10718267.683 ops/s
+Iteration   5: 10700426.807 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg":
+  10460511.275 ±(99.9%) 258942.657 ops/s [Average]
+  (min, avg, max) = (10059288.440, 10460511.275, 10718267.683), stdev = 242215.122
+  CI (99.9%): [10201568.618, 10719453.932] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 51.39% complete, ETA 02:10:19
+# Fork: 1 of 3
+# Warmup Iteration   1: 9061234.646 ops/s
+# Warmup Iteration   2: 9006605.396 ops/s
+Iteration   1: 9134747.972 ops/s
+Iteration   2: 9074659.935 ops/s
+Iteration   3: 9100279.782 ops/s
+Iteration   4: 9046159.516 ops/s
+Iteration   5: 9156349.666 ops/s
+
+# Run progress: 51.85% complete, ETA 02:09:03
+# Fork: 2 of 3
+# Warmup Iteration   1: 8997268.731 ops/s
+# Warmup Iteration   2: 8993077.714 ops/s
+Iteration   1: 9141166.442 ops/s
+Iteration   2: 9175188.320 ops/s
+Iteration   3: 9108397.159 ops/s
+Iteration   4: 9159489.363 ops/s
+Iteration   5: 9175356.741 ops/s
+
+# Run progress: 52.31% complete, ETA 02:07:48
+# Fork: 3 of 3
+# Warmup Iteration   1: 8515016.339 ops/s
+# Warmup Iteration   2: 8454305.915 ops/s
+Iteration   1: 8496368.430 ops/s
+Iteration   2: 8450952.484 ops/s
+Iteration   3: 8500352.374 ops/s
+Iteration   4: 8506498.183 ops/s
+Iteration   5: 8491527.016 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg":
+  8914499.559 ±(99.9%) 335168.405 ops/s [Average]
+  (min, avg, max) = (8450952.484, 8914499.559, 9175356.741), stdev = 313516.734
+  CI (99.9%): [8579331.154, 9249667.964] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 52.78% complete, ETA 02:06:33
+# Fork: 1 of 3
+# Warmup Iteration   1: 3512820.635 ops/s
+# Warmup Iteration   2: 3609377.557 ops/s
+Iteration   1: 3612419.507 ops/s
+Iteration   2: 3605458.759 ops/s
+Iteration   3: 3603598.265 ops/s
+Iteration   4: 3600841.345 ops/s
+Iteration   5: 3581645.585 ops/s
+
+# Run progress: 53.24% complete, ETA 02:05:19
+# Fork: 2 of 3
+# Warmup Iteration   1: 3004553.105 ops/s
+# Warmup Iteration   2: 3071939.312 ops/s
+Iteration   1: 3088599.551 ops/s
+Iteration   2: 3117244.862 ops/s
+Iteration   3: 3104747.936 ops/s
+Iteration   4: 3111480.627 ops/s
+Iteration   5: 3129412.726 ops/s
+
+# Run progress: 53.70% complete, ETA 02:04:06
+# Fork: 3 of 3
+# Warmup Iteration   1: 3415089.305 ops/s
+# Warmup Iteration   2: 3555406.632 ops/s
+Iteration   1: 3559108.237 ops/s
+Iteration   2: 3584469.635 ops/s
+Iteration   3: 3578670.790 ops/s
+Iteration   4: 3575626.596 ops/s
+Iteration   5: 3589808.813 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg":
+  3429542.216 ±(99.9%) 250346.138 ops/s [Average]
+  (min, avg, max) = (3088599.551, 3429542.216, 3612419.507), stdev = 234173.933
+  CI (99.9%): [3179196.077, 3679888.354] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 54.17% complete, ETA 02:02:52
+# Fork: 1 of 3
+# Warmup Iteration   1: 3373447.116 ops/s
+# Warmup Iteration   2: 3480957.966 ops/s
+Iteration   1: 3510710.032 ops/s
+Iteration   2: 3523085.853 ops/s
+Iteration   3: 3519584.057 ops/s
+Iteration   4: 3533673.587 ops/s
+Iteration   5: 3502779.841 ops/s
+
+# Run progress: 54.63% complete, ETA 02:01:38
+# Fork: 2 of 3
+# Warmup Iteration   1: 3268226.054 ops/s
+# Warmup Iteration   2: 3322206.250 ops/s
+Iteration   1: 3370011.796 ops/s
+Iteration   2: 3348842.017 ops/s
+Iteration   3: 3310683.976 ops/s
+Iteration   4: 3334354.259 ops/s
+Iteration   5: 3335651.125 ops/s
+
+# Run progress: 55.09% complete, ETA 02:00:25
+# Fork: 3 of 3
+# Warmup Iteration   1: 3236367.763 ops/s
+# Warmup Iteration   2: 3344214.276 ops/s
+Iteration   1: 3339459.691 ops/s
+Iteration   2: 3270419.807 ops/s
+Iteration   3: 3249932.258 ops/s
+Iteration   4: 3240556.535 ops/s
+Iteration   5: 3241138.019 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template1Arg":
+  3375392.190 ±(99.9%) 119400.278 ops/s [Average]
+  (min, avg, max) = (3240556.535, 3375392.190, 3533673.587), stdev = 111687.094
+  CI (99.9%): [3255991.912, 3494792.468] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 55.56% complete, ETA 01:59:11
+# Fork: 1 of 3
+# Warmup Iteration   1: 4526285.945 ops/s
+# Warmup Iteration   2: 4660180.791 ops/s
+Iteration   1: 4781124.006 ops/s
+Iteration   2: 4766449.404 ops/s
+Iteration   3: 4769646.408 ops/s
+Iteration   4: 4773197.880 ops/s
+Iteration   5: 4781901.522 ops/s
+
+# Run progress: 56.02% complete, ETA 01:57:56
+# Fork: 2 of 3
+# Warmup Iteration   1: 4838548.552 ops/s
+# Warmup Iteration   2: 5054971.480 ops/s
+Iteration   1: 5133413.034 ops/s
+Iteration   2: 5115076.435 ops/s
+Iteration   3: 5110116.439 ops/s
+Iteration   4: 5093049.179 ops/s
+Iteration   5: 5106312.804 ops/s
+
+# Run progress: 56.48% complete, ETA 01:56:41
+# Fork: 3 of 3
+# Warmup Iteration   1: 4823333.046 ops/s
+# Warmup Iteration   2: 4991575.764 ops/s
+Iteration   1: 5032647.031 ops/s
+Iteration   2: 5012896.996 ops/s
+Iteration   3: 5012796.725 ops/s
+Iteration   4: 5061229.936 ops/s
+Iteration   5: 5065691.276 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args":
+  4974369.938 ±(99.9%) 160932.359 ops/s [Average]
+  (min, avg, max) = (4766449.404, 4974369.938, 5133413.034), stdev = 150536.229
+  CI (99.9%): [4813437.579, 5135302.298] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 56.94% complete, ETA 01:55:26
+# Fork: 1 of 3
+# Warmup Iteration   1: 4193069.462 ops/s
+# Warmup Iteration   2: 4319088.890 ops/s
+Iteration   1: 4372965.467 ops/s
+Iteration   2: 4389219.067 ops/s
+Iteration   3: 4415802.319 ops/s
+Iteration   4: 4408449.033 ops/s
+Iteration   5: 4400521.503 ops/s
+
+# Run progress: 57.41% complete, ETA 01:54:10
+# Fork: 2 of 3
+# Warmup Iteration   1: 4240491.340 ops/s
+# Warmup Iteration   2: 4274425.385 ops/s
+Iteration   1: 4330578.150 ops/s
+Iteration   2: 4331554.698 ops/s
+Iteration   3: 4358388.756 ops/s
+Iteration   4: 4336532.219 ops/s
+Iteration   5: 4357957.139 ops/s
+
+# Run progress: 57.87% complete, ETA 01:52:55
+# Fork: 3 of 3
+# Warmup Iteration   1: 4186732.281 ops/s
+# Warmup Iteration   2: 4320498.118 ops/s
+Iteration   1: 4320291.149 ops/s
+Iteration   2: 4350086.896 ops/s
+Iteration   3: 4353358.325 ops/s
+Iteration   4: 4341497.232 ops/s
+Iteration   5: 4355501.714 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args":
+  4361513.578 ±(99.9%) 31822.345 ops/s [Average]
+  (min, avg, max) = (4320291.149, 4361513.578, 4415802.319), stdev = 29766.641
+  CI (99.9%): [4329691.233, 4393335.923] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 58.33% complete, ETA 01:51:40
+# Fork: 1 of 3
+# Warmup Iteration   1: 3111706.493 ops/s
+# Warmup Iteration   2: 3272216.234 ops/s
+Iteration   1: 3273994.915 ops/s
+Iteration   2: 3229218.157 ops/s
+Iteration   3: 3237946.785 ops/s
+Iteration   4: 3236855.900 ops/s
+Iteration   5: 3232651.320 ops/s
+
+# Run progress: 58.80% complete, ETA 01:50:26
+# Fork: 2 of 3
+# Warmup Iteration   1: 3009061.121 ops/s
+# Warmup Iteration   2: 2978843.250 ops/s
+Iteration   1: 3081750.426 ops/s
+Iteration   2: 3131802.390 ops/s
+Iteration   3: 3113160.389 ops/s
+Iteration   4: 3142454.717 ops/s
+Iteration   5: 3126641.016 ops/s
+
+# Run progress: 59.26% complete, ETA 01:49:13
+# Fork: 3 of 3
+# Warmup Iteration   1: 3057182.607 ops/s
+# Warmup Iteration   2: 3141384.560 ops/s
+Iteration   1: 3136042.966 ops/s
+Iteration   2: 3157628.559 ops/s
+Iteration   3: 3154502.542 ops/s
+Iteration   4: 3145734.679 ops/s
+Iteration   5: 3154812.516 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args":
+  3170346.485 ±(99.9%) 60484.581 ops/s [Average]
+  (min, avg, max) = (3081750.426, 3170346.485, 3273994.915), stdev = 56577.315
+  CI (99.9%): [3109861.904, 3230831.067] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 59.72% complete, ETA 01:47:59
+# Fork: 1 of 3
+# Warmup Iteration   1: 2601001.859 ops/s
+# Warmup Iteration   2: 2698626.332 ops/s
+Iteration   1: 2714978.990 ops/s
+Iteration   2: 2692419.405 ops/s
+Iteration   3: 2684208.013 ops/s
+Iteration   4: 2711883.897 ops/s
+Iteration   5: 2704744.100 ops/s
+
+# Run progress: 60.19% complete, ETA 01:46:45
+# Fork: 2 of 3
+# Warmup Iteration   1: 3008764.494 ops/s
+# Warmup Iteration   2: 3210152.143 ops/s
+Iteration   1: 3220652.812 ops/s
+Iteration   2: 3247069.346 ops/s
+Iteration   3: 3226182.036 ops/s
+Iteration   4: 3214711.279 ops/s
+Iteration   5: 3239463.006 ops/s
+
+# Run progress: 60.65% complete, ETA 01:45:32
+# Fork: 3 of 3
+# Warmup Iteration   1: 2977576.003 ops/s
+# Warmup Iteration   2: 3057036.405 ops/s
+Iteration   1: 3097032.092 ops/s
+Iteration   2: 3087630.163 ops/s
+Iteration   3: 3088940.261 ops/s
+Iteration   4: 3096712.106 ops/s
+Iteration   5: 3100616.980 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.template5Args":
+  3008482.966 ±(99.9%) 248014.379 ops/s [Average]
+  (min, avg, max) = (2684208.013, 3008482.966, 3247069.346), stdev = 231992.804
+  CI (99.9%): [2760468.587, 3256497.345] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 61.11% complete, ETA 01:44:18
+# Fork: 1 of 3
+# Warmup Iteration   1: 440127.887 ops/s
+# Warmup Iteration   2: 457417.047 ops/s
+Iteration   1: 458280.741 ops/s
+Iteration   2: 449476.470 ops/s
+Iteration   3: 451924.388 ops/s
+Iteration   4: 456637.415 ops/s
+Iteration   5: 457858.610 ops/s
+
+# Run progress: 61.57% complete, ETA 01:43:03
+# Fork: 2 of 3
+# Warmup Iteration   1: 439003.773 ops/s
+# Warmup Iteration   2: 445671.249 ops/s
+Iteration   1: 451050.252 ops/s
+Iteration   2: 443798.416 ops/s
+Iteration   3: 451593.787 ops/s
+Iteration   4: 455065.123 ops/s
+Iteration   5: 448396.648 ops/s
+
+# Run progress: 62.04% complete, ETA 01:41:48
+# Fork: 3 of 3
+# Warmup Iteration   1: 439989.327 ops/s
+# Warmup Iteration   2: 457958.329 ops/s
+Iteration   1: 453476.929 ops/s
+Iteration   2: 457608.187 ops/s
+Iteration   3: 459188.231 ops/s
+Iteration   4: 450556.125 ops/s
+Iteration   5: 452535.761 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException":
+  453163.139 ±(99.9%) 4604.811 ops/s [Average]
+  (min, avg, max) = (443798.416, 453163.139, 459188.231), stdev = 4307.343
+  CI (99.9%): [448558.328, 457767.950] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 62.50% complete, ETA 01:40:33
+# Fork: 1 of 3
+# Warmup Iteration   1: 274043.547 ops/s
+# Warmup Iteration   2: 278637.206 ops/s
+Iteration   1: 277054.958 ops/s
+Iteration   2: 278746.617 ops/s
+Iteration   3: 278376.713 ops/s
+Iteration   4: 277087.037 ops/s
+Iteration   5: 276969.980 ops/s
+
+# Run progress: 62.96% complete, ETA 01:39:18
+# Fork: 2 of 3
+# Warmup Iteration   1: 267597.970 ops/s
+# Warmup Iteration   2: 274452.444 ops/s
+Iteration   1: 276035.707 ops/s
+Iteration   2: 275856.071 ops/s
+Iteration   3: 273938.021 ops/s
+Iteration   4: 274270.391 ops/s
+Iteration   5: 274536.970 ops/s
+
+# Run progress: 63.43% complete, ETA 01:38:03
+# Fork: 3 of 3
+# Warmup Iteration   1: 257052.396 ops/s
+# Warmup Iteration   2: 259056.740 ops/s
+Iteration   1: 258364.131 ops/s
+Iteration   2: 263399.679 ops/s
+Iteration   3: 262611.146 ops/s
+Iteration   4: 262819.421 ops/s
+Iteration   5: 262150.191 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException":
+  271481.135 ±(99.9%) 7741.495 ops/s [Average]
+  (min, avg, max) = (258364.131, 271481.135, 278746.617), stdev = 7241.399
+  CI (99.9%): [263739.640, 279222.631] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 63.89% complete, ETA 01:36:48
+# Fork: 1 of 3
+# Warmup Iteration   1: 260686.545 ops/s
+# Warmup Iteration   2: 232074.013 ops/s
+Iteration   1: 232733.482 ops/s
+Iteration   2: 233832.417 ops/s
+Iteration   3: 234051.845 ops/s
+Iteration   4: 233485.415 ops/s
+Iteration   5: 233788.672 ops/s
+
+# Run progress: 64.35% complete, ETA 01:35:34
+# Fork: 2 of 3
+# Warmup Iteration   1: 262631.910 ops/s
+# Warmup Iteration   2: 234119.624 ops/s
+Iteration   1: 233288.764 ops/s
+Iteration   2: 216554.555 ops/s
+Iteration   3: 231602.938 ops/s
+Iteration   4: 234269.367 ops/s
+Iteration   5: 233460.218 ops/s
+
+# Run progress: 64.81% complete, ETA 01:34:21
+# Fork: 3 of 3
+# Warmup Iteration   1: 260896.209 ops/s
+# Warmup Iteration   2: 229301.945 ops/s
+Iteration   1: 223218.952 ops/s
+Iteration   2: 233149.827 ops/s
+Iteration   3: 233120.884 ops/s
+Iteration   4: 232887.696 ops/s
+Iteration   5: 229162.410 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException":
+  231240.496 ±(99.9%) 5276.492 ops/s [Average]
+  (min, avg, max) = (216554.555, 231240.496, 234269.367), stdev = 4935.634
+  CI (99.9%): [225964.004, 236516.988] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 65.28% complete, ETA 01:33:07
+# Fork: 1 of 3
+# Warmup Iteration   1: 206836.202 ops/s
+# Warmup Iteration   2: 211102.371 ops/s
+Iteration   1: 212197.480 ops/s
+Iteration   2: 212255.196 ops/s
+Iteration   3: 211170.294 ops/s
+Iteration   4: 212909.723 ops/s
+Iteration   5: 210505.579 ops/s
+
+# Run progress: 65.74% complete, ETA 01:31:53
+# Fork: 2 of 3
+# Warmup Iteration   1: 205722.396 ops/s
+# Warmup Iteration   2: 213168.531 ops/s
+Iteration   1: 213240.061 ops/s
+Iteration   2: 209907.497 ops/s
+Iteration   3: 210949.088 ops/s
+Iteration   4: 209039.021 ops/s
+Iteration   5: 209980.718 ops/s
+
+# Run progress: 66.20% complete, ETA 01:30:39
+# Fork: 3 of 3
+# Warmup Iteration   1: 203439.959 ops/s
+# Warmup Iteration   2: 211599.210 ops/s
+Iteration   1: 212777.590 ops/s
+Iteration   2: 209541.019 ops/s
+Iteration   3: 210115.306 ops/s
+Iteration   4: 211209.741 ops/s
+Iteration   5: 208613.708 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateCachedException":
+  210960.801 ±(99.9%) 1560.108 ops/s [Average]
+  (min, avg, max) = (208613.708, 210960.801, 213240.061), stdev = 1459.326
+  CI (99.9%): [209400.694, 212520.909] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 66.67% complete, ETA 01:29:25
+# Fork: 1 of 3
+# Warmup Iteration   1: 69319.766 ops/s
+# Warmup Iteration   2: 70776.801 ops/s
+Iteration   1: 70615.560 ops/s
+Iteration   2: 71255.994 ops/s
+Iteration   3: 71325.106 ops/s
+Iteration   4: 70503.062 ops/s
+Iteration   5: 69346.370 ops/s
+
+# Run progress: 67.13% complete, ETA 01:28:11
+# Fork: 2 of 3
+# Warmup Iteration   1: 68816.955 ops/s
+# Warmup Iteration   2: 71222.325 ops/s
+Iteration   1: 70703.446 ops/s
+Iteration   2: 70627.795 ops/s
+Iteration   3: 70420.248 ops/s
+Iteration   4: 70649.163 ops/s
+Iteration   5: 71704.582 ops/s
+
+# Run progress: 67.59% complete, ETA 01:26:56
+# Fork: 3 of 3
+# Warmup Iteration   1: 68730.400 ops/s
+# Warmup Iteration   2: 71402.664 ops/s
+Iteration   1: 71311.016 ops/s
+Iteration   2: 71401.700 ops/s
+Iteration   3: 71547.134 ops/s
+Iteration   4: 71920.712 ops/s
+Iteration   5: 71349.471 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException":
+  70978.757 ±(99.9%) 700.045 ops/s [Average]
+  (min, avg, max) = (69346.370, 70978.757, 71920.712), stdev = 654.823
+  CI (99.9%): [70278.712, 71678.803] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 68.06% complete, ETA 01:25:41
+# Fork: 1 of 3
+# Warmup Iteration   1: 59527.714 ops/s
+# Warmup Iteration   2: 61696.967 ops/s
+Iteration   1: 61700.635 ops/s
+Iteration   2: 62305.752 ops/s
+Iteration   3: 62404.526 ops/s
+Iteration   4: 61884.345 ops/s
+Iteration   5: 62454.845 ops/s
+
+# Run progress: 68.52% complete, ETA 01:24:26
+# Fork: 2 of 3
+# Warmup Iteration   1: 59928.480 ops/s
+# Warmup Iteration   2: 61897.391 ops/s
+Iteration   1: 62038.090 ops/s
+Iteration   2: 62201.763 ops/s
+Iteration   3: 61652.123 ops/s
+Iteration   4: 62005.540 ops/s
+Iteration   5: 62555.113 ops/s
+
+# Run progress: 68.98% complete, ETA 01:23:11
+# Fork: 3 of 3
+# Warmup Iteration   1: 60170.665 ops/s
+# Warmup Iteration   2: 61921.492 ops/s
+Iteration   1: 62231.614 ops/s
+Iteration   2: 62031.750 ops/s
+Iteration   3: 62472.683 ops/s
+Iteration   4: 62112.792 ops/s
+Iteration   5: 61782.784 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException":
+  62122.290 ±(99.9%) 306.669 ops/s [Average]
+  (min, avg, max) = (61652.123, 62122.290, 62555.113), stdev = 286.858
+  CI (99.9%): [61815.621, 62428.959] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 69.44% complete, ETA 01:21:56
+# Fork: 1 of 3
+# Warmup Iteration   1: 61038.699 ops/s
+# Warmup Iteration   2: 63310.217 ops/s
+Iteration   1: 63357.259 ops/s
+Iteration   2: 63137.206 ops/s
+Iteration   3: 63175.288 ops/s
+Iteration   4: 63145.705 ops/s
+Iteration   5: 62718.737 ops/s
+
+# Run progress: 69.91% complete, ETA 01:20:42
+# Fork: 2 of 3
+# Warmup Iteration   1: 60668.802 ops/s
+# Warmup Iteration   2: 62555.635 ops/s
+Iteration   1: 62942.376 ops/s
+Iteration   2: 62969.640 ops/s
+Iteration   3: 62980.600 ops/s
+Iteration   4: 62562.862 ops/s
+Iteration   5: 62761.784 ops/s
+
+# Run progress: 70.37% complete, ETA 01:19:28
+# Fork: 3 of 3
+# Warmup Iteration   1: 60921.478 ops/s
+# Warmup Iteration   2: 63141.995 ops/s
+Iteration   1: 63307.273 ops/s
+Iteration   2: 62922.791 ops/s
+Iteration   3: 62779.751 ops/s
+Iteration   4: 61843.708 ops/s
+Iteration   5: 62383.942 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException":
+  62865.928 ±(99.9%) 416.579 ops/s [Average]
+  (min, avg, max) = (61843.708, 62865.928, 63357.259), stdev = 389.668
+  CI (99.9%): [62449.349, 63282.507] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 70.83% complete, ETA 01:18:14
+# Fork: 1 of 3
+# Warmup Iteration   1: 52214.651 ops/s
+# Warmup Iteration   2: 54038.837 ops/s
+Iteration   1: 54465.859 ops/s
+Iteration   2: 54240.427 ops/s
+Iteration   3: 54036.334 ops/s
+Iteration   4: 54337.299 ops/s
+Iteration   5: 54480.344 ops/s
+
+# Run progress: 71.30% complete, ETA 01:17:00
+# Fork: 2 of 3
+# Warmup Iteration   1: 54490.811 ops/s
+# Warmup Iteration   2: 56203.099 ops/s
+Iteration   1: 56353.437 ops/s
+Iteration   2: 56647.462 ops/s
+Iteration   3: 56546.405 ops/s
+Iteration   4: 55781.821 ops/s
+Iteration   5: 55514.175 ops/s
+
+# Run progress: 71.76% complete, ETA 01:15:45
+# Fork: 3 of 3
+# Warmup Iteration   1: 53873.552 ops/s
+# Warmup Iteration   2: 56329.705 ops/s
+Iteration   1: 56002.929 ops/s
+Iteration   2: 56659.799 ops/s
+Iteration   3: 56621.162 ops/s
+Iteration   4: 56493.052 ops/s
+Iteration   5: 55982.054 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.templateException":
+  55610.837 ±(99.9%) 1080.409 ops/s [Average]
+  (min, avg, max) = (54036.334, 55610.837, 56659.799), stdev = 1010.615
+  CI (99.9%): [54530.428, 56691.246] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp
+# Parameters: (config = noop, encoding = ASCII)
+
+# Run progress: 72.22% complete, ETA 01:14:31
+# Fork: 1 of 3
+# Warmup Iteration   1: 46939143.033 ops/s
+# Warmup Iteration   2: 47017232.479 ops/s
+Iteration   1: 47172356.039 ops/s
+Iteration   2: 47253813.979 ops/s
+Iteration   3: 47338400.230 ops/s
+Iteration   4: 47160207.846 ops/s
+Iteration   5: 46939284.590 ops/s
+
+# Run progress: 72.69% complete, ETA 01:13:16
+# Fork: 2 of 3
+# Warmup Iteration   1: 46592463.258 ops/s
+# Warmup Iteration   2: 46840387.779 ops/s
+Iteration   1: 46923286.937 ops/s
+Iteration   2: 47005982.423 ops/s
+Iteration   3: 47045432.408 ops/s
+Iteration   4: 46837179.526 ops/s
+Iteration   5: 46542306.879 ops/s
+
+# Run progress: 73.15% complete, ETA 01:12:01
+# Fork: 3 of 3
+# Warmup Iteration   1: 46265177.905 ops/s
+# Warmup Iteration   2: 47063222.017 ops/s
+Iteration   1: 47153090.412 ops/s
+Iteration   2: 46889134.541 ops/s
+Iteration   3: 46910398.571 ops/s
+Iteration   4: 46752065.093 ops/s
+Iteration   5: 46872353.659 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp":
+  46986352.876 ±(99.9%) 221446.004 ops/s [Average]
+  (min, avg, max) = (46542306.879, 46986352.876, 47338400.230), stdev = 207140.729
+  CI (99.9%): [46764906.872, 47207798.879] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp
+# Parameters: (config = noop, encoding = UTF-8)
+
+# Run progress: 73.61% complete, ETA 01:10:47
+# Fork: 1 of 3
+# Warmup Iteration   1: 46557784.288 ops/s
+# Warmup Iteration   2: 46843733.907 ops/s
+Iteration   1: 46688924.079 ops/s
+Iteration   2: 46778066.253 ops/s
+Iteration   3: 46821530.495 ops/s
+Iteration   4: 46947838.978 ops/s
+Iteration   5: 46738370.204 ops/s
+
+# Run progress: 74.07% complete, ETA 01:09:32
+# Fork: 2 of 3
+# Warmup Iteration   1: 46319235.172 ops/s
+# Warmup Iteration   2: 46259410.264 ops/s
+Iteration   1: 46703123.669 ops/s
+Iteration   2: 46763164.352 ops/s
+Iteration   3: 46800357.480 ops/s
+Iteration   4: 46718597.074 ops/s
+Iteration   5: 47177588.831 ops/s
+
+# Run progress: 74.54% complete, ETA 01:08:17
+# Fork: 3 of 3
+# Warmup Iteration   1: 46879316.314 ops/s
+# Warmup Iteration   2: 46703487.558 ops/s
+Iteration   1: 46904386.053 ops/s
+Iteration   2: 47038801.782 ops/s
+Iteration   3: 46872751.469 ops/s
+Iteration   4: 46993577.854 ops/s
+Iteration   5: 46704441.703 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp":
+  46843434.685 ±(99.9%) 153970.079 ops/s [Average]
+  (min, avg, max) = (46688924.079, 46843434.685, 47177588.831), stdev = 144023.707
+  CI (99.9%): [46689464.606, 46997404.764] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp
+# Parameters: (config = file, encoding = ASCII)
+
+# Run progress: 75.00% complete, ETA 01:07:02
+# Fork: 1 of 3
+# Warmup Iteration   1: 46704959.480 ops/s
+# Warmup Iteration   2: 46875924.537 ops/s
+Iteration   1: 47089286.700 ops/s
+Iteration   2: 46802191.050 ops/s
+Iteration   3: 46957828.310 ops/s
+Iteration   4: 47046449.233 ops/s
+Iteration   5: 46911163.220 ops/s
+
+# Run progress: 75.46% complete, ETA 01:05:47
+# Fork: 2 of 3
+# Warmup Iteration   1: 46837497.313 ops/s
+# Warmup Iteration   2: 46929309.224 ops/s
+Iteration   1: 47206743.514 ops/s
+Iteration   2: 47123517.940 ops/s
+Iteration   3: 47322767.043 ops/s
+Iteration   4: 46967305.168 ops/s
+Iteration   5: 46952213.582 ops/s
+
+# Run progress: 75.93% complete, ETA 01:04:33
+# Fork: 3 of 3
+# Warmup Iteration   1: 46891829.612 ops/s
+# Warmup Iteration   2: 47237192.044 ops/s
+Iteration   1: 47470022.525 ops/s
+Iteration   2: 47371355.304 ops/s
+Iteration   3: 47527550.727 ops/s
+Iteration   4: 47205626.674 ops/s
+Iteration   5: 47190354.989 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp":
+  47142958.399 ±(99.9%) 227421.063 ops/s [Average]
+  (min, avg, max) = (46802191.050, 47142958.399, 47527550.727), stdev = 212729.804
+  CI (99.9%): [46915537.335, 47370379.462] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp
+# Parameters: (config = file, encoding = UTF-8)
+
+# Run progress: 76.39% complete, ETA 01:03:18
+# Fork: 1 of 3
+# Warmup Iteration   1: 47007997.542 ops/s
+# Warmup Iteration   2: 47174445.451 ops/s
+Iteration   1: 47246959.630 ops/s
+Iteration   2: 47259386.887 ops/s
+Iteration   3: 47262619.868 ops/s
+Iteration   4: 47338842.894 ops/s
+Iteration   5: 47279166.753 ops/s
+
+# Run progress: 76.85% complete, ETA 01:02:03
+# Fork: 2 of 3
+# Warmup Iteration   1: 47032020.059 ops/s
+# Warmup Iteration   2: 46868217.933 ops/s
+Iteration   1: 46984886.290 ops/s
+Iteration   2: 47096909.953 ops/s
+Iteration   3: 47151815.382 ops/s
+Iteration   4: 47102049.367 ops/s
+Iteration   5: 47084804.708 ops/s
+
+# Run progress: 77.31% complete, ETA 01:00:48
+# Fork: 3 of 3
+# Warmup Iteration   1: 46807611.856 ops/s
+# Warmup Iteration   2: 46997457.119 ops/s
+Iteration   1: 46479144.405 ops/s
+Iteration   2: 46875569.528 ops/s
+Iteration   3: 46652872.848 ops/s
+Iteration   4: 46990571.116 ops/s
+Iteration   5: 47084235.489 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.gflog.GflogThroughputBenchmark.timestamp":
+  47059322.341 ±(99.9%) 255862.509 ops/s [Average]
+  (min, avg, max) = (46479144.405, 47059322.341, 47338842.894), stdev = 239333.949
+  CI (99.9%): [46803459.833, 47315184.850] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.baseline
+# Parameters: (config = noop)
+
+# Run progress: 77.78% complete, ETA 00:59:34
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1584923749.976 ops/s
+# Warmup Iteration   2: 1614082999.878 ops/s
+Iteration   1: 1641191350.448 ops/s
+Iteration   2: 1648633523.921 ops/s
+Iteration   3: 1671568434.087 ops/s
+Iteration   4: 1670138444.436 ops/s
+Iteration   5: 1665435058.069 ops/s
+
+# Run progress: 78.24% complete, ETA 00:58:19
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1645262865.301 ops/s
+# Warmup Iteration   2: 1686104870.173 ops/s
+Iteration   1: 1676729520.194 ops/s
+Iteration   2: 1678608187.882 ops/s
+Iteration   3: 1680940682.450 ops/s
+Iteration   4: 1697090144.626 ops/s
+Iteration   5: 1689010273.222 ops/s
+
+# Run progress: 78.70% complete, ETA 00:57:04
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1670998131.605 ops/s
+# Warmup Iteration   2: 1698889547.683 ops/s
+Iteration   1: 1700010995.698 ops/s
+Iteration   2: 1689877365.059 ops/s
+Iteration   3: 1696422598.443 ops/s
+Iteration   4: 1695992464.916 ops/s
+Iteration   5: 1690129070.200 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.baseline":
+  1679451874.243 ±(99.9%) 18906656.327 ops/s [Average]
+  (min, avg, max) = (1641191350.448, 1679451874.243, 1700010995.698), stdev = 17685298.061
+  CI (99.9%): [1660545217.916, 1698358530.571] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.baseline
+# Parameters: (config = file)
+
+# Run progress: 79.17% complete, ETA 00:55:50
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1676845098.834 ops/s
+# Warmup Iteration   2: 1703298992.416 ops/s
+Iteration   1: 1688873564.217 ops/s
+Iteration   2: 1691128689.486 ops/s
+Iteration   3: 1693261868.341 ops/s
+Iteration   4: 1696094942.579 ops/s
+Iteration   5: 1700616579.298 ops/s
+
+# Run progress: 79.63% complete, ETA 00:54:35
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1673975266.487 ops/s
+# Warmup Iteration   2: 1699204690.740 ops/s
+Iteration   1: 1692668309.072 ops/s
+Iteration   2: 1689156773.824 ops/s
+Iteration   3: 1679087790.448 ops/s
+Iteration   4: 1694246753.942 ops/s
+Iteration   5: 1695575502.078 ops/s
+
+# Run progress: 80.09% complete, ETA 00:53:21
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1670773891.109 ops/s
+# Warmup Iteration   2: 1697192174.274 ops/s
+Iteration   1: 1685301159.786 ops/s
+Iteration   2: 1693597350.127 ops/s
+Iteration   3: 1693136477.608 ops/s
+Iteration   4: 1694492937.857 ops/s
+Iteration   5: 1682222873.546 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.baseline":
+  1691297438.147 ±(99.9%) 5988842.964 ops/s [Average]
+  (min, avg, max) = (1679087790.448, 1691297438.147, 1700616579.298), stdev = 5601967.425
+  CI (99.9%): [1685308595.183, 1697286281.112] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log0Arg
+# Parameters: (config = noop)
+
+# Run progress: 80.56% complete, ETA 00:52:06
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2589431.152 ops/s
+# Warmup Iteration   2: 2775826.514 ops/s
+Iteration   1: 2772179.486 ops/s
+Iteration   2: 2751017.121 ops/s
+Iteration   3: 2739278.797 ops/s
+Iteration   4: 2727430.618 ops/s
+Iteration   5: 2725818.687 ops/s
+
+# Run progress: 81.02% complete, ETA 00:50:52
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2610913.735 ops/s
+# Warmup Iteration   2: 2709734.999 ops/s
+Iteration   1: 2704305.813 ops/s
+Iteration   2: 2678876.944 ops/s
+Iteration   3: 2686917.673 ops/s
+Iteration   4: 2694776.822 ops/s
+Iteration   5: 2686487.588 ops/s
+
+# Run progress: 81.48% complete, ETA 00:49:37
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2702043.977 ops/s
+# Warmup Iteration   2: 2735369.758 ops/s
+Iteration   1: 2742390.434 ops/s
+Iteration   2: 2744397.814 ops/s
+Iteration   3: 2724052.122 ops/s
+Iteration   4: 2718767.509 ops/s
+Iteration   5: 2700531.996 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log0Arg":
+  2719815.295 ±(99.9%) 29179.206 ops/s [Average]
+  (min, avg, max) = (2678876.944, 2719815.295, 2772179.486), stdev = 27294.247
+  CI (99.9%): [2690636.089, 2748994.500] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log0Arg
+# Parameters: (config = file)
+
+# Run progress: 81.94% complete, ETA 00:48:23
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1550459.173 ops/s
+# Warmup Iteration   2: 1769834.426 ops/s
+Iteration   1: 1751866.269 ops/s
+Iteration   2: 1766679.492 ops/s
+Iteration   3: 1765119.500 ops/s
+Iteration   4: 1767897.498 ops/s
+Iteration   5: 1747520.698 ops/s
+
+# Run progress: 82.41% complete, ETA 00:47:09
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1644725.142 ops/s
+# Warmup Iteration   2: 1743090.717 ops/s
+Iteration   1: 1760279.819 ops/s
+Iteration   2: 1748814.161 ops/s
+Iteration   3: 1760317.749 ops/s
+Iteration   4: 1756922.774 ops/s
+Iteration   5: 1761938.430 ops/s
+
+# Run progress: 82.87% complete, ETA 00:45:54
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1427600.732 ops/s
+# Warmup Iteration   2: 1498766.745 ops/s
+Iteration   1: 1507714.736 ops/s
+Iteration   2: 1512952.650 ops/s
+Iteration   3: 1531942.451 ops/s
+Iteration   4: 1535399.283 ops/s
+Iteration   5: 1532768.718 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log0Arg":
+  1680542.282 ±(99.9%) 122746.172 ops/s [Average]
+  (min, avg, max) = (1507714.736, 1680542.282, 1767897.498), stdev = 114816.845
+  CI (99.9%): [1557796.110, 1803288.453] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log10Args
+# Parameters: (config = noop)
+
+# Run progress: 83.33% complete, ETA 00:44:40
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+895254.595 ops/s
+# Warmup Iteration   2: 964057.390 ops/s
+Iteration   1: 966304.629 ops/s
+Iteration   2: 975566.066 ops/s
+Iteration   3: 971805.754 ops/s
+Iteration   4: 974049.095 ops/s
+Iteration   5: 972340.617 ops/s
+
+# Run progress: 83.80% complete, ETA 00:43:26
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+952375.889 ops/s
+# Warmup Iteration   2: 1022471.848 ops/s
+Iteration   1: 1022828.222 ops/s
+Iteration   2: 1028893.380 ops/s
+Iteration   3: 1028558.570 ops/s
+Iteration   4: 1025195.152 ops/s
+Iteration   5: 1016893.967 ops/s
+
+# Run progress: 84.26% complete, ETA 00:42:11
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+891864.471 ops/s
+# Warmup Iteration   2: 972562.110 ops/s
+Iteration   1: 968147.408 ops/s
+Iteration   2: 969313.989 ops/s
+Iteration   3: 968607.056 ops/s
+Iteration   4: 978783.636 ops/s
+Iteration   5: 982348.615 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log10Args":
+  989975.744 ±(99.9%) 27485.028 ops/s [Average]
+  (min, avg, max) = (966304.629, 989975.744, 1028893.380), stdev = 25709.512
+  CI (99.9%): [962490.716, 1017460.772] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log10Args
+# Parameters: (config = file)
+
+# Run progress: 84.72% complete, ETA 00:40:57
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1044644.699 ops/s
+# Warmup Iteration   2: 1119997.601 ops/s
+Iteration   1: 1116876.928 ops/s
+Iteration   2: 1106568.737 ops/s
+Iteration   3: 1109197.810 ops/s
+Iteration   4: 1115336.901 ops/s
+Iteration   5: 1110794.711 ops/s
+
+# Run progress: 85.19% complete, ETA 00:39:42
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+930650.627 ops/s
+# Warmup Iteration   2: 1054628.046 ops/s
+Iteration   1: 1116845.642 ops/s
+Iteration   2: 1120128.359 ops/s
+Iteration   3: 1128007.179 ops/s
+Iteration   4: 1121189.909 ops/s
+Iteration   5: 1118828.025 ops/s
+
+# Run progress: 85.65% complete, ETA 00:38:28
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1062708.220 ops/s
+# Warmup Iteration   2: 1145623.429 ops/s
+Iteration   1: 1131864.347 ops/s
+Iteration   2: 1140622.747 ops/s
+Iteration   3: 1141801.610 ops/s
+Iteration   4: 1145597.483 ops/s
+Iteration   5: 1138751.996 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log10Args":
+  1124160.826 ±(99.9%) 13639.113 ops/s [Average]
+  (min, avg, max) = (1106568.737, 1124160.826, 1145597.483), stdev = 12758.035
+  CI (99.9%): [1110521.712, 1137799.939] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log1Arg
+# Parameters: (config = noop)
+
+# Run progress: 86.11% complete, ETA 00:37:14
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2179294.590 ops/s
+# Warmup Iteration   2: 2297289.827 ops/s
+Iteration   1: 2289966.578 ops/s
+Iteration   2: 2303529.473 ops/s
+Iteration   3: 2301850.830 ops/s
+Iteration   4: 2297160.940 ops/s
+Iteration   5: 2284608.817 ops/s
+
+# Run progress: 86.57% complete, ETA 00:35:59
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2190063.737 ops/s
+# Warmup Iteration   2: 2257084.220 ops/s
+Iteration   1: 2266323.489 ops/s
+Iteration   2: 2250489.252 ops/s
+Iteration   3: 2257197.349 ops/s
+Iteration   4: 2254533.267 ops/s
+Iteration   5: 2248802.256 ops/s
+
+# Run progress: 87.04% complete, ETA 00:34:45
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2021318.265 ops/s
+# Warmup Iteration   2: 2182161.083 ops/s
+Iteration   1: 2162559.674 ops/s
+Iteration   2: 2170795.185 ops/s
+Iteration   3: 2182119.707 ops/s
+Iteration   4: 2177467.534 ops/s
+Iteration   5: 2151428.677 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log1Arg":
+  2239922.202 ±(99.9%) 59175.069 ops/s [Average]
+  (min, avg, max) = (2151428.677, 2239922.202, 2303529.473), stdev = 55352.397
+  CI (99.9%): [2180747.132, 2299097.271] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log1Arg
+# Parameters: (config = file)
+
+# Run progress: 87.50% complete, ETA 00:33:30
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1593726.811 ops/s
+# Warmup Iteration   2: 1688351.314 ops/s
+Iteration   1: 1678172.867 ops/s
+Iteration   2: 1664719.776 ops/s
+Iteration   3: 1666757.051 ops/s
+Iteration   4: 1677523.106 ops/s
+Iteration   5: 1664450.097 ops/s
+
+# Run progress: 87.96% complete, ETA 00:32:16
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1573611.308 ops/s
+# Warmup Iteration   2: 1667329.577 ops/s
+Iteration   1: 1635370.221 ops/s
+Iteration   2: 1645340.160 ops/s
+Iteration   3: 1643564.600 ops/s
+Iteration   4: 1645017.781 ops/s
+Iteration   5: 1656840.468 ops/s
+
+# Run progress: 88.43% complete, ETA 00:31:02
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1577218.089 ops/s
+# Warmup Iteration   2: 1665267.958 ops/s
+Iteration   1: 1665006.918 ops/s
+Iteration   2: 1674469.253 ops/s
+Iteration   3: 1668763.554 ops/s
+Iteration   4: 1683598.410 ops/s
+Iteration   5: 1694606.563 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log1Arg":
+  1664280.055 ±(99.9%) 17710.174 ops/s [Average]
+  (min, avg, max) = (1635370.221, 1664280.055, 1694606.563), stdev = 16566.108
+  CI (99.9%): [1646569.881, 1681990.229] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log5Args
+# Parameters: (config = noop)
+
+# Run progress: 88.89% complete, ETA 00:29:47
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1302770.709 ops/s
+# Warmup Iteration   2: 1402005.628 ops/s
+Iteration   1: 1423646.380 ops/s
+Iteration   2: 1413067.075 ops/s
+Iteration   3: 1417431.916 ops/s
+Iteration   4: 1422048.179 ops/s
+Iteration   5: 1431633.042 ops/s
+
+# Run progress: 89.35% complete, ETA 00:28:33
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1252962.747 ops/s
+# Warmup Iteration   2: 1337544.851 ops/s
+Iteration   1: 1339120.775 ops/s
+Iteration   2: 1351040.662 ops/s
+Iteration   3: 1353696.744 ops/s
+Iteration   4: 1356289.349 ops/s
+Iteration   5: 1354709.795 ops/s
+
+# Run progress: 89.81% complete, ETA 00:27:18
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1333208.488 ops/s
+# Warmup Iteration   2: 1393947.475 ops/s
+Iteration   1: 1411361.458 ops/s
+Iteration   2: 1414898.252 ops/s
+Iteration   3: 1414063.466 ops/s
+Iteration   4: 1412390.092 ops/s
+Iteration   5: 1405675.387 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log5Args":
+  1394738.171 ±(99.9%) 35050.215 ops/s [Average]
+  (min, avg, max) = (1339120.775, 1394738.171, 1431633.042), stdev = 32785.993
+  CI (99.9%): [1359687.957, 1429788.386] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log5Args
+# Parameters: (config = file)
+
+# Run progress: 90.28% complete, ETA 00:26:04
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1295056.046 ops/s
+# Warmup Iteration   2: 1394808.792 ops/s
+Iteration   1: 1380999.159 ops/s
+Iteration   2: 1382066.937 ops/s
+Iteration   3: 1390017.272 ops/s
+Iteration   4: 1381526.992 ops/s
+Iteration   5: 1387213.619 ops/s
+
+# Run progress: 90.74% complete, ETA 00:24:49
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1161632.291 ops/s
+# Warmup Iteration   2: 1321891.604 ops/s
+Iteration   1: 1326887.559 ops/s
+Iteration   2: 1323502.798 ops/s
+Iteration   3: 1320506.202 ops/s
+Iteration   4: 1316525.419 ops/s
+Iteration   5: 1329175.230 ops/s
+
+# Run progress: 91.20% complete, ETA 00:23:35
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+1259424.184 ops/s
+# Warmup Iteration   2: 1343029.399 ops/s
+Iteration   1: 1369812.358 ops/s
+Iteration   2: 1372585.959 ops/s
+Iteration   3: 1393621.997 ops/s
+Iteration   4: 1378096.404 ops/s
+Iteration   5: 1378551.353 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.log5Args":
+  1362072.617 ±(99.9%) 31107.530 ops/s [Average]
+  (min, avg, max) = (1316525.419, 1362072.617, 1393621.997), stdev = 29098.003
+  CI (99.9%): [1330965.087, 1393180.147] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logCachedException
+# Parameters: (config = noop)
+
+# Run progress: 91.67% complete, ETA 00:22:21
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2644434.617 ops/s
+# Warmup Iteration   2: 2621305.188 ops/s
+Iteration   1: 2630389.559 ops/s
+Iteration   2: 2629803.961 ops/s
+Iteration   3: 2641980.958 ops/s
+Iteration   4: 2626163.621 ops/s
+Iteration   5: 2633479.305 ops/s
+
+# Run progress: 92.13% complete, ETA 00:21:06
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2614678.180 ops/s
+# Warmup Iteration   2: 2763537.150 ops/s
+Iteration   1: 2805200.920 ops/s
+Iteration   2: 2766742.338 ops/s
+Iteration   3: 2749783.107 ops/s
+Iteration   4: 2724811.500 ops/s
+Iteration   5: 2745352.063 ops/s
+
+# Run progress: 92.59% complete, ETA 00:19:52
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+2610404.520 ops/s
+# Warmup Iteration   2: 2674969.708 ops/s
+Iteration   1: 2728392.861 ops/s
+Iteration   2: 2730996.092 ops/s
+Iteration   3: 2728001.885 ops/s
+Iteration   4: 2722196.780 ops/s
+Iteration   5: 2726211.896 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logCachedException":
+  2705967.123 ±(99.9%) 61866.695 ops/s [Average]
+  (min, avg, max) = (2626163.621, 2705967.123, 2805200.920), stdev = 57870.145
+  CI (99.9%): [2644100.428, 2767833.818] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logCachedException
+# Parameters: (config = file)
+
+# Run progress: 93.06% complete, ETA 00:18:37
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+42157.891 ops/s
+# Warmup Iteration   2: 18085.808 ops/s
+Iteration   1: 18072.554 ops/s
+Iteration   2: 18145.788 ops/s
+Iteration   3: 18142.024 ops/s
+Iteration   4: 18076.562 ops/s
+Iteration   5: 18064.198 ops/s
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 24 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 19 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+
+# Run progress: 93.52% complete, ETA 00:17:23
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+42336.662 ops/s
+# Warmup Iteration   2: 17920.717 ops/s
+Iteration   1: 18367.306 ops/s
+Iteration   2: 18414.811 ops/s
+Iteration   3: 18225.541 ops/s
+Iteration   4: 18350.542 ops/s
+Iteration   5: 18429.295 ops/s
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 24 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 19 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+
+# Run progress: 93.98% complete, ETA 00:16:09
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+42522.124 ops/s
+# Warmup Iteration   2: 18710.919 ops/s
+Iteration   1: 18921.691 ops/s
+Iteration   2: 18869.022 ops/s
+Iteration   3: 18894.710 ops/s
+Iteration   4: 18942.477 ops/s
+Iteration   5: 18789.264 ops/s
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 24 seconds more...>
+
+Non-finished threads:
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 19 seconds more...>
+
+Non-finished threads:
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logCachedException":
+  18447.052 ±(99.9%) 365.929 ops/s [Average]
+  (min, avg, max) = (18064.198, 18447.052, 18942.477), stdev = 342.291
+  CI (99.9%): [18081.123, 18812.982] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logException
+# Parameters: (config = noop)
+
+# Run progress: 94.44% complete, ETA 00:14:55
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+279662.422 ops/s
+# Warmup Iteration   2: 299815.397 ops/s
+Iteration   1: 299649.433 ops/s
+Iteration   2: 301599.763 ops/s
+Iteration   3: 302971.203 ops/s
+Iteration   4: 301220.923 ops/s
+Iteration   5: 301301.907 ops/s
+
+# Run progress: 94.91% complete, ETA 00:13:41
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+276694.345 ops/s
+# Warmup Iteration   2: 302936.203 ops/s
+Iteration   1: 308530.281 ops/s
+Iteration   2: 304115.565 ops/s
+Iteration   3: 304319.282 ops/s
+Iteration   4: 303019.757 ops/s
+Iteration   5: 302132.346 ops/s
+
+# Run progress: 95.37% complete, ETA 00:12:26
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+280892.913 ops/s
+# Warmup Iteration   2: 307455.795 ops/s
+Iteration   1: 307016.127 ops/s
+Iteration   2: 305448.302 ops/s
+Iteration   3: 306630.600 ops/s
+Iteration   4: 305710.589 ops/s
+Iteration   5: 308166.915 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logException":
+  304122.199 ±(99.9%) 2914.016 ops/s [Average]
+  (min, avg, max) = (299649.433, 304122.199, 308530.281), stdev = 2725.772
+  CI (99.9%): [301208.184, 307036.215] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logException
+# Parameters: (config = file)
+
+# Run progress: 95.83% complete, ETA 00:11:11
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+38651.545 ops/s
+# Warmup Iteration   2: 14555.353 ops/s
+Iteration   1: 14516.944 ops/s
+Iteration   2: 14782.096 ops/s
+Iteration   3: 14770.941 ops/s
+Iteration   4: 14685.315 ops/s
+Iteration   5: 14591.567 ops/s
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 24 seconds more...>
+
+Non-finished threads:
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 19 seconds more...>
+
+Non-finished threads:
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+
+
+# Run progress: 96.30% complete, ETA 00:09:57
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+37665.373 ops/s
+# Warmup Iteration   2: 13500.427 ops/s
+Iteration   1: 13631.408 ops/s
+Iteration   2: 13632.808 ops/s
+Iteration   3: 13551.827 ops/s
+Iteration   4: 13717.984 ops/s
+Iteration   5: 13663.003 ops/s
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 24 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 19 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+
+# Run progress: 96.76% complete, ETA 00:08:43
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+38305.106 ops/s
+# Warmup Iteration   2: 13792.226 ops/s
+Iteration   1: 13964.714 ops/s
+Iteration   2: 14034.622 ops/s
+Iteration   3: 13949.812 ops/s
+Iteration   4: 13932.356 ops/s
+Iteration   5: 13949.317 ops/s
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 24 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+<JMH had finished, but forked VM did not exit, are there stray running threads? Waiting 19 seconds more...>
+
+Non-finished threads:
+
+Thread[DestroyJavaVM,5,main]
+  at java.base@11.0.10/java.lang.Object.wait(Native Method)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1305)
+  at java.base@11.0.10/java.lang.Thread.join(Thread.java:1380)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks.runHooks(ApplicationShutdownHooks.java:107)
+  at java.base@11.0.10/java.lang.ApplicationShutdownHooks$1.run(ApplicationShutdownHooks.java:46)
+  at java.base@11.0.10/java.lang.Shutdown.runHooks(Shutdown.java:130)
+  at java.base@11.0.10/java.lang.Shutdown.shutdown(Shutdown.java:186)
+
+Thread[pool-2-thread-1,5,main]
+  at java.base@11.0.10/java.lang.Thread.sleep(Native Method)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerDisruptor.stop(AsyncLoggerDisruptor.java:149)
+  at app//org.apache.logging.log4j.core.async.AsyncLoggerContext.stop(AsyncLoggerContext.java:105)
+  at app//org.apache.logging.log4j.core.LoggerContext$1.run(LoggerContext.java:317)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry$RegisteredCancellable.run(DefaultShutdownCallbackRegistry.java:119)
+  at app//org.apache.logging.log4j.core.util.DefaultShutdownCallbackRegistry.run(DefaultShutdownCallbackRegistry.java:78)
+  at java.base@11.0.10/java.lang.Thread.run(Thread.java:834)
+
+
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.logException":
+  14091.648 ±(99.9%) 481.809 ops/s [Average]
+  (min, avg, max) = (13551.827, 14091.648, 14782.096), stdev = 450.684
+  CI (99.9%): [13609.839, 14573.456] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.timestamp
+# Parameters: (config = noop)
+
+# Run progress: 97.22% complete, ETA 00:07:28
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+45680759.004 ops/s
+# Warmup Iteration   2: 46247701.489 ops/s
+Iteration   1: 46445354.557 ops/s
+Iteration   2: 46518709.574 ops/s
+Iteration   3: 46235904.629 ops/s
+Iteration   4: 46613662.075 ops/s
+Iteration   5: 46566326.803 ops/s
+
+# Run progress: 97.69% complete, ETA 00:06:13
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+46316139.711 ops/s
+# Warmup Iteration   2: 46614801.448 ops/s
+Iteration   1: 46722825.042 ops/s
+Iteration   2: 46664815.917 ops/s
+Iteration   3: 46470787.406 ops/s
+Iteration   4: 46447811.704 ops/s
+Iteration   5: 46635817.682 ops/s
+
+# Run progress: 98.15% complete, ETA 00:04:59
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+46672851.433 ops/s
+# Warmup Iteration   2: 46913294.481 ops/s
+Iteration   1: 46928682.833 ops/s
+Iteration   2: 46714286.080 ops/s
+Iteration   3: 46742237.762 ops/s
+Iteration   4: 46958463.860 ops/s
+Iteration   5: 47022289.803 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.timestamp":
+  46645865.049 ±(99.9%) 228830.494 ops/s [Average]
+  (min, avg, max) = (46235904.629, 46645865.049, 47022289.803), stdev = 214048.186
+  CI (99.9%): [46417034.555, 46874695.543] (assumes normal distribution)
+
+
+# JMH version: 1.27
+# VM version: JDK 11.0.10, OpenJDK 64-Bit Server VM, 11.0.10+9-LTS
+# VM invoker: /usr/lib/jvm/java-11-openjdk-11.0.10.0.9-0.el7_9.x86_64/bin/java
+# VM options: -Xms1g -Xmx1g -Dbenchmark.affinity.base=2
+# JMH blackhole mode: full blackhole + dont-inline hint
+# Warmup: 2 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.timestamp
+# Parameters: (config = file)
+
+# Run progress: 98.61% complete, ETA 00:03:44
+# Fork: 1 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+46551170.260 ops/s
+# Warmup Iteration   2: 46824228.189 ops/s
+Iteration   1: 46631515.415 ops/s
+Iteration   2: 47085455.824 ops/s
+Iteration   3: 47116050.599 ops/s
+Iteration   4: 47025768.986 ops/s
+Iteration   5: 47177831.838 ops/s
+
+# Run progress: 99.07% complete, ETA 00:02:29
+# Fork: 2 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+46787527.434 ops/s
+# Warmup Iteration   2: 46860038.998 ops/s
+Iteration   1: 46764348.328 ops/s
+Iteration   2: 46893488.992 ops/s
+Iteration   3: 46896036.590 ops/s
+Iteration   4: 47059914.804 ops/s
+Iteration   5: 46973228.613 ops/s
+
+# Run progress: 99.54% complete, ETA 00:01:14
+# Fork: 3 of 3
+# Warmup Iteration   1: WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+46383715.429 ops/s
+# Warmup Iteration   2: 46935751.788 ops/s
+Iteration   1: 47007949.666 ops/s
+Iteration   2: 47061881.174 ops/s
+Iteration   3: 46882423.713 ops/s
+Iteration   4: 46925607.969 ops/s
+Iteration   5: 47099970.926 ops/s
+
+
+Result "com.epam.deltix.gflog.benchmark.log4j.Log4jThroughputBenchmark.timestamp":
+  46973431.563 ±(99.9%) 154786.522 ops/s [Average]
+  (min, avg, max) = (46631515.415, 46973431.563, 47177831.838), stdev = 144787.408
+  CI (99.9%): [46818645.041, 47128218.084] (assumes normal distribution)
+
+
+# Run complete. Total time: 04:29:10
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+Benchmark                                                         (config)  (encoding)   Mode  Cnt           Score          Error  Units
+c.e.d.g.b.gflog.GflogThroughputBenchmark.baseline                     noop       ASCII  thrpt   15  1678377697.823 ± 11652853.873  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.baseline                     noop       UTF-8  thrpt   15  1693946913.043 ±  8264739.847  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.baseline                     file       ASCII  thrpt   15  1697583808.008 ±  5993913.631  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.baseline                     file       UTF-8  thrpt   15  1682278789.648 ±  9721681.655  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry0Arg                    noop       ASCII  thrpt   15    14236797.017 ±   232931.787  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry0Arg                    noop       UTF-8  thrpt   15    13893530.418 ±   462828.752  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry0Arg                    file       ASCII  thrpt   15     3569176.979 ±   113862.621  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry0Arg                    file       UTF-8  thrpt   15     3471878.288 ±   251281.844  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry10Args                  noop       ASCII  thrpt   15     5017191.519 ±    65198.027  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry10Args                  noop       UTF-8  thrpt   15     4262492.324 ±    22206.266  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry10Args                  file       ASCII  thrpt   15     2942398.058 ±    39809.823  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry10Args                  file       UTF-8  thrpt   15     2962780.077 ±    65968.397  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry1Arg                    noop       ASCII  thrpt   15    12263249.507 ±   233600.381  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry1Arg                    noop       UTF-8  thrpt   15    12013585.861 ±   444255.147  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry1Arg                    file       ASCII  thrpt   15     3336906.982 ±    93574.018  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry1Arg                    file       UTF-8  thrpt   15     3467328.097 ±   204414.917  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry5Args                   noop       ASCII  thrpt   15     7256336.352 ±   550547.065  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry5Args                   noop       UTF-8  thrpt   15     6670432.140 ±   160877.398  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry5Args                   file       ASCII  thrpt   15     3165530.154 ±   220672.932  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entry5Args                   file       UTF-8  thrpt   15     3152344.408 ±   170501.335  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryCachedException         noop       ASCII  thrpt   15      452007.067 ±     2587.711  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryCachedException         noop       UTF-8  thrpt   15      279669.884 ±     2920.405  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryCachedException         file       ASCII  thrpt   15      233188.190 ±     1309.577  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryCachedException         file       UTF-8  thrpt   15      210457.101 ±     2794.442  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryException               noop       ASCII  thrpt   15       72254.979 ±      326.198  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryException               noop       UTF-8  thrpt   15       62265.672 ±      442.068  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryException               file       ASCII  thrpt   15       63063.272 ±      490.014  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.entryException               file       UTF-8  thrpt   15       55233.363 ±      379.080  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template0Arg                 noop       ASCII  thrpt   15    13072586.639 ±   623551.369  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template0Arg                 noop       UTF-8  thrpt   15    13262341.092 ±    63790.712  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template0Arg                 file       ASCII  thrpt   15     3288703.482 ±   182190.617  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template0Arg                 file       UTF-8  thrpt   15     3003947.461 ±   192999.589  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template10Args               noop       ASCII  thrpt   15     3064980.113 ±    33459.535  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template10Args               noop       UTF-8  thrpt   15     2608876.553 ±    56018.100  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template10Args               file       ASCII  thrpt   15     2958536.560 ±    66418.332  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template10Args               file       UTF-8  thrpt   15     2584954.929 ±    22711.052  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template1Arg                 noop       ASCII  thrpt   15    10460511.275 ±   258942.657  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template1Arg                 noop       UTF-8  thrpt   15     8914499.559 ±   335168.405  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template1Arg                 file       ASCII  thrpt   15     3429542.216 ±   250346.138  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template1Arg                 file       UTF-8  thrpt   15     3375392.190 ±   119400.278  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template5Args                noop       ASCII  thrpt   15     4974369.938 ±   160932.359  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template5Args                noop       UTF-8  thrpt   15     4361513.578 ±    31822.345  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template5Args                file       ASCII  thrpt   15     3170346.485 ±    60484.581  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.template5Args                file       UTF-8  thrpt   15     3008482.966 ±   248014.379  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateCachedException      noop       ASCII  thrpt   15      453163.139 ±     4604.811  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateCachedException      noop       UTF-8  thrpt   15      271481.135 ±     7741.495  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateCachedException      file       ASCII  thrpt   15      231240.496 ±     5276.492  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateCachedException      file       UTF-8  thrpt   15      210960.801 ±     1560.108  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateException            noop       ASCII  thrpt   15       70978.757 ±      700.045  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateException            noop       UTF-8  thrpt   15       62122.290 ±      306.669  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateException            file       ASCII  thrpt   15       62865.928 ±      416.579  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.templateException            file       UTF-8  thrpt   15       55610.837 ±     1080.409  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.timestamp                    noop       ASCII  thrpt   15    46986352.876 ±   221446.004  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.timestamp                    noop       UTF-8  thrpt   15    46843434.685 ±   153970.079  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.timestamp                    file       ASCII  thrpt   15    47142958.399 ±   227421.063  ops/s
+c.e.d.g.b.gflog.GflogThroughputBenchmark.timestamp                    file       UTF-8  thrpt   15    47059322.341 ±   255862.509  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.baseline                     noop         N/A  thrpt   15  1679451874.243 ± 18906656.327  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.baseline                     file         N/A  thrpt   15  1691297438.147 ±  5988842.964  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log0Arg                      noop         N/A  thrpt   15     2719815.295 ±    29179.206  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log0Arg                      file         N/A  thrpt   15     1680542.282 ±   122746.172  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log10Args                    noop         N/A  thrpt   15      989975.744 ±    27485.028  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log10Args                    file         N/A  thrpt   15     1124160.826 ±    13639.113  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log1Arg                      noop         N/A  thrpt   15     2239922.202 ±    59175.069  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log1Arg                      file         N/A  thrpt   15     1664280.055 ±    17710.174  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log5Args                     noop         N/A  thrpt   15     1394738.171 ±    35050.215  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.log5Args                     file         N/A  thrpt   15     1362072.617 ±    31107.530  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.logCachedException           noop         N/A  thrpt   15     2705967.123 ±    61866.695  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.logCachedException           file         N/A  thrpt   15       18447.052 ±      365.929  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.logException                 noop         N/A  thrpt   15      304122.199 ±     2914.016  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.logException                 file         N/A  thrpt   15       14091.648 ±      481.809  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.timestamp                    noop         N/A  thrpt   15    46645865.049 ±   228830.494  ops/s
+c.e.d.g.b.log4j.Log4jThroughputBenchmark.timestamp                    file         N/A  thrpt   15    46973431.563 ±   154786.522  ops/s
