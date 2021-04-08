@@ -203,5 +203,5 @@ Note that JOL does not count off-heap memory and static roots.
 10 MB is added to gflog result. 8 MB is off-heap ring buffer. 2 MB is extra space in reserve.
 
 <p align="center">
-  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/memory-noop.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/memory-noop.svg" width="100%" height="100%"/>
 </p>
