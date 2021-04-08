@@ -97,7 +97,7 @@ Java Microbenchmark Harness ([JMH](https://openjdk.java.net/projects/code-tools/
 * Warmup Interval: 10 sec
 * Measurement Iterations: 5
 * Measurement Interval: 10 sec
-* Forks: 2
+* Forks: 3
 * Threads: 1-6
 * Affinity: 2-7
 
@@ -107,13 +107,13 @@ Log records are formatted and passed to the background thread, but the appender 
 A file appender is used to measure the sustained throughput when logging to a file.
 
 <p align="center">
-  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/throughput-noop.svg" width="90%" height="90%"/>
-  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/throughput-file.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/throughput-noop.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/throughput-file.svg" width="90%" height="90%"/>
 </p>
 
 Disk write throughput utilization from the declared (520 MB/s):
- * gflog - **72.73%** - (3.10 * 122 / 520)
- * log4j - **30.03%** - (1.28 * 122 / 520)
+ * gflog - **71.55%** - (3.05 * 122 / 520)
+ * log4j - **29.56%** - (1.26 * 122 / 520)
 
 ## Latency
 The following [code](https://github.com/epam/gflog/blob/main/gflog-benchmark/src/main/java/com/epam/deltix/gflog/benchmark/util/LatencyBenchmarkRunner.java) is used to measure service latency:
@@ -129,19 +129,20 @@ A file appender is used to measure the service latency. The duration (3 min) is 
 at which a message is logged. An application thread catches up instantly if the next point is missed. 
 Note that it might cause a batch of messages to be logged at once on a context switch. 
 
-**baseline** is empty method and represents the overhead of the harness which runs latency benchmarks.
+**baseline** is an empty method and represents the overhead of the harness which runs latency benchmarks.
 
 **timestamp** is System.currentTimeMillis() and represents the cost of getting the current time within the harness.
 
 <p align="center">
-  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/latency-file-99.svg" width="90%" height="90%"/>
-  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/latency-file-9999.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/latency-file-99.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/latency-file-9999.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/latency-file-999999.svg" width="90%" height="90%"/>
 </p>
 
 ## Memory
 Java Object Layout ([JOL](https://openjdk.java.net/projects/code-tools/jol/)) library is used to measure memory footprint.
 It is run to traverse object reachability graph from a logger instance after logging a message "Hello there!" 
-(marked as before) and after logging 1M messages (marked as after) with the following random distribution:
+(marked as 0) and after logging 1M/10M/100M messages (marked as 1M/10M/100M) with the following random distribution:
 
 * 50% - a message with the length from 0 to 100
 * 20% - a message with the length from 0 to 200
@@ -150,57 +151,57 @@ It is run to traverse object reachability graph from a logger instance after log
 * 9%  - a message with the length from 0 to 500
 * 1%  - a message with the length from 0 to 1000
 
-**gflog top 5 (java 11/before)**
+**gflog top 5 (java 11 / 0 - "Hello world!")**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
-| 3539           |                          198     |             704240     |   byte[]
-| 3415           |                           24     |              81960     |   java.lang.String
+| 3542           |                          198     |             704416     |   byte[]
+| 3418           |                           24     |              82032     |   java.lang.String
 | 149            |                          500     |              74624     |   int[]
 | 1977           |                           37     |              74192     |   java.lang.Object[]
-| 916            |                           72     |              65952     |   java.lang.reflect.Field
-| **23801**      |                            -     |             **1592992**|   **(total)**
+| 917            |                           72     |              66024     |   java.lang.reflect.Field
+| **23819**      |                            -     |             **1593952**|   **(total)**
 
-**gflog top 5 (java 11/after)**
+**gflog top 5 (java 11 / 1 million messages)**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
-| 3764           |                          189     |             712464     |   byte[]
-| 3629           |                           24     |              87096     |   java.lang.String
-| 1200           |                           72     |              86400     |   java.lang.reflect.Field
+| 3767           |                          189     |             712640     |   byte[]
+| 3632           |                           24     |              87168     |   java.lang.String
+| 1201           |                           72     |              86472     |   java.lang.reflect.Field
 | 150            |                          497     |              74640     |   int[]
 | 1977           |                           37     |              74192     |   java.lang.Object[]
-| **24788**      |                            -     |             **1638136**|   **(total)**
+| **24806**      |                            -     |             **1639096**|   **(total)**
 
-**log4j top 7 (java 11/before)**
-
-| **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
-| ----------     |  -------------------------       | ------------------     | ----------------------------
-| 524288         |                            104   |              54525952  |   org.apache.logging.log4j.core.async.RingBufferLogEvent
-| 524287         |                             32   |              16777184  |   org.apache.logging.log4j.util.SortedArrayStringMap
-| 524288         |                             24   |              12582912  |   org.apache.logging.log4j.core.time.MutableInstant
-| 450            |                           4836   |               2176552  |   int[]
-| 598            |                           3575   |               2138160  |   java.lang.Object[]
-| 5634           |                            147   |                832400  |   byte[]
-| 5475           |                             24   |                131400  |   java.lang.String
-| **1603392**    |                            -     |            **89951328**|   **(total)**
-
-**log4j top 7 (java 11/after)**
+**log4j top 7 (java 11 / 0 - "Hello world!")**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
-|  268545        |                            293   |              78715824  |   byte[]
-|  524288        |                            104   |              54525952  |   org.apache.logging.log4j.core.async.RingBufferLogEvent
-|  262743        |                             64   |              16818248  |   java.lang.Object[]
-|  524288        |                             24   |              12582912  |   org.apache.logging.log4j.core.time.MutableInstant
-|  262144        |                             32   |               8388608  |   org.apache.logging.log4j.util.SortedArrayStringMap
+| 262144         |                            104   |              27262976  |   org.apache.logging.log4j.core.async.RingBufferLogEvent
+| 262143         |                             32   |               8388576  |   org.apache.logging.log4j.util.SortedArrayStringMap
+| 262144         |                             24   |               6291456  |   org.apache.logging.log4j.core.time.MutableInstant
+| 438            |                           2574   |               1127784  |   int[]
+| 585            |                           1860   |               1088376  |   java.lang.Object[]
+| 5521           |                            148   |                817992  |   byte[]
+| 5366           |                             24   |                128784  |   java.lang.String
+| **815994**     |                              -   |            **45861064**|   **(total)**
+
+**log4j top 7 (java 11 / 1 million messages)**
+
+| **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
+| ----------     |  -------------------------       | ------------------     | ----------------------------
+|  268410        |                            293   |              78834264  |   byte[]
+|  262144        |                            104   |              27262976  |   org.apache.logging.log4j.core.async.RingBufferLogEvent
+|  262729        |                             60   |              15768440  |   java.lang.Object[]
 |  262144        |                             24   |               6291456  |   java.lang.StringBuilder
-|     465        |                           4683   |               2177816  |   int[]
-| **2131148**    |                            -     |           **180541488**|   **(total)**
+|  262144        |                             24   |               6291456  |   org.apache.logging.log4j.core.time.MutableInstant
+|     455        |                           2481   |               1129080  |   int[]
+|    6100        |                             24   |                146400  |   java.lang.String
+| **1343666**    |                              -   |           **136581600**|   **(total)**
 
 Note that JOL does not count off-heap memory and static roots. 
 10 MB is added to gflog result. 8 MB is off-heap ring buffer. 2 MB is extra space in reserve.
 
 <p align="center">
-  <img src="https://github.com/epam/gflog/wiki/benchmark-2021-03-23/memory-noop.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/memory-noop.svg" width="90%" height="90%"/>
 </p>
