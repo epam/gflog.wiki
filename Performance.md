@@ -140,69 +140,68 @@ Note that it might cause a batch of messages to be logged at once on a context s
 </p>
 
 ## Memory
-Java Object Layout ([JOL](https://openjdk.java.net/projects/code-tools/jol/)) library is used to measure memory footprint.
-It is run to traverse object reachability graph from a logger instance after logging a message "Hello there!" 
-(marked as 0) and after logging 1M/10M/100M messages (marked as 1M/10M/100M) with the following random distribution:
+Java Object Layout ([JOL](https://openjdk.java.net/projects/code-tools/jol/)) library is used to estimate memory footprint.
+It is run to traverse object reachability graph from a logger instance after logging 1/1M/10M/100M messages with the following random distribution:
 
-* 50% - a message with the length from 0 to 100
-* 20% - a message with the length from 0 to 200
-* 10% - a message with the length from 0 to 300
-* 10% - a message with the length from 0 to 400
-* 9%  - a message with the length from 0 to 500
-* 1%  - a message with the length from 0 to 1000
+* 50% - a message with a length from 0 to 100
+* 20% - a message with a length from 0 to 200
+* 10% - a message with a length from 0 to 300
+* 10% - a message with a length from 0 to 400
+* 9%  - a message with a length from 0 to 500
+* 1%  - a message with a length from 0 to 1000
 
-**gflog top 5 (java 11 / 0 - "Hello world!")**
-
-| **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
-| ----------     |  -------------------------       | ------------------     | ----------------------------
-| 3542           |                          198     |             704416     |   byte[]
-| 3418           |                           24     |              82032     |   java.lang.String
-| 149            |                          500     |              74624     |   int[]
-| 1977           |                           37     |              74192     |   java.lang.Object[]
-| 917            |                           72     |              66024     |   java.lang.reflect.Field
-| **23819**      |                            -     |             **1593952**|   **(total)**
-
-**gflog top 5 (java 11 / 1 million messages)**
+**gflog top 5 (java: 11, messages: 1)**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
-| 3767           |                          189     |             712640     |   byte[]
-| 3632           |                           24     |              87168     |   java.lang.String
-| 1201           |                           72     |              86472     |   java.lang.reflect.Field
-| 150            |                          497     |              74640     |   int[]
-| 1977           |                           37     |              74192     |   java.lang.Object[]
-| **24806**      |                            -     |             **1639096**|   **(total)**
+| 3512           |                          200     |             702416     |   byte[]
+| 2443           |                           36     |              88256     |   java.lang.Object[]
+| 3390           |                           24     |              81360     |   java.lang.String
+| 2338           |                           32     |              74816     |   java.lang.invoke.LambdaForm$Name
+|  148           |                          504     |              74624     |   int[]
+| **24960**      |                            -     |             **1654232**|   **(total)**
 
-**log4j top 7 (java 11 / 0 - "Hello world!")**
-
-| **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
-| ----------     |  -------------------------       | ------------------     | ----------------------------
-| 262144         |                            104   |              27262976  |   org.apache.logging.log4j.core.async.RingBufferLogEvent
-| 262143         |                             32   |               8388576  |   org.apache.logging.log4j.util.SortedArrayStringMap
-| 262144         |                             24   |               6291456  |   org.apache.logging.log4j.core.time.MutableInstant
-| 438            |                           2574   |               1127784  |   int[]
-| 585            |                           1860   |               1088376  |   java.lang.Object[]
-| 5521           |                            148   |                817992  |   byte[]
-| 5366           |                             24   |                128784  |   java.lang.String
-| **815994**     |                              -   |            **45861064**|   **(total)**
-
-**log4j top 7 (java 11 / 1 million messages)**
+**gflog top 5 (java: 11, messages: 1 million)**
 
 | **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
 | ----------     |  -------------------------       | ------------------     | ----------------------------
-|  268410        |                            293   |              78834264  |   byte[]
+| 3738           |                          190     |             710792     |   byte[]
+| 1235           |                           72     |              88920     |   java.lang.reflect.Field
+| 2443           |                           36     |              88256     |   java.lang.Object[]
+| 3602           |                           24     |              86448     |   java.lang.String
+|  632           |                          120     |              75840     |   java.lang.Class
+| **25984**      |                            -     |             **1702872**|   **(total)**
+
+**log4j top 7 (java: 11, messages: 1)**
+
+| **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
+| ----------     |  -------------------------       | ------------------     | ----------------------------
+|    262144      |                            104   |              27262976  |   org.apache.logging.log4j.core.async.RingBufferLogEvent
+|    262143      |                             32   |               8388576  |   org.apache.logging.log4j.util.SortedArrayStringMap
+|    262144      |                             24   |               6291456  |   org.apache.logging.log4j.core.time.MutableInstant
+|       437      |                           2583   |               1128808  |   int[]
+|       601      |                           1812   |               1089336  |   java.lang.Object[]
+|      5486      |                            148   |                816392  |   byte[]
+|      5331      |                             24   |                127944  |   java.lang.String
+| **815846**     |                              -   |            **45866000**|   **(total)**
+
+**log4j top 7 (java: 11, messages: 1 million)**
+
+| **Instances**  |  **Footprint/Instances (bytes)** |  **Footprint (bytes)** | **Type**
+| ----------     |  -------------------------       | ------------------     | ----------------------------
+|  268263        |                            283   |              76023096  |   byte[]
 |  262144        |                            104   |              27262976  |   org.apache.logging.log4j.core.async.RingBufferLogEvent
-|  262729        |                             60   |              15768440  |   java.lang.Object[]
+|  262745        |                             60   |              15769368  |   java.lang.Object[]
 |  262144        |                             24   |               6291456  |   java.lang.StringBuilder
 |  262144        |                             24   |               6291456  |   org.apache.logging.log4j.core.time.MutableInstant
-|     455        |                           2481   |               1129080  |   int[]
-|    6100        |                             24   |                146400  |   java.lang.String
-| **1343666**    |                              -   |           **136581600**|   **(total)**
+|     452        |                           2497   |               1129048  |   int[]
+|    5958        |                             24   |                142992  |   java.lang.String
+| **1342827**    |                              -   |           **133755584**|   **(total)**
 
 Note that JOL does not count off-heap memory and static roots. 
 10 MB is added to gflog result. 8 MB is off-heap ring buffer. 2 MB is extra space in reserve.
 
 <p align="center">
-  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/memory-java11-noop.svg" width="90%" height="90%"/>
-  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-08/memory-java8-noop.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-28/memory-java11-noop.svg" width="90%" height="90%"/>
+  <img src="https://github.com/epam/gflog/wiki/benchmarks-2021-04-28/memory-java8-noop.svg" width="90%" height="90%"/>
 </p>
