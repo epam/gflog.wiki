@@ -1,6 +1,6 @@
 # Performance
 
-# Intro
+## Intro
 How to measure a logging library performance? It is a good question. 
 Here we are going to make a relative comparison with log4j well-known among java community. 
 We will take one logger configuration for gflog and log4j and see how they perform from 3 different angles: 
