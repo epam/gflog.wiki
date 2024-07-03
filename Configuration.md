@@ -43,7 +43,7 @@ LogConfigurator.configure("/my-absolute-path/gflog-sample.xml", properties);
 ```
 
 Gflog supports nested substitutions in default values from system properties and environment variables:
-* **${some.property:-some.value}** - resolved from the passed properties or from the system properties by default.
+* **${some.property:-some.value}** - resolved from the passed properties or from system properties by default.
 * **${sys:some.property:-some.value}** - resolved from system properties.
 * **${env:SOME_PROPERTY:-some.value}** - resolved from environment variables.
 * **${env:SOME_PROPERTY:-${sys:some.property:-some.value}}** - resolved from environment variables if found, otherwise from system properties.
