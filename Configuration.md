@@ -42,6 +42,13 @@ properties.put("app.name", "my-app");                                         //
 LogConfigurator.configure("/my-absolute-path/gflog-sample.xml", properties);
 ```
 
+Gflog supports nested substitutions in default values from system properties and environment variables:
+* **${some.property:-some.value}** - resolved from the passed properties or from the system properties by default.
+* **${sys:some.property:-some.value}** - resolved from system properties.
+* **${env:SOME_PROPERTY:-some.value}** - resolved from environment variables.
+* **${env:SOME_PROPERTY:-${sys:some.property:-some.value}}** - resolved from environment variables if found, otherwise from system properties.
+
+
 ### Shutdown Hook
 Use LogConfigurator::configureWithShutdown to register a shutdown hook to automatically unconfigure **gflog**. But be aware that you can miss some log messages at the end because shutdown hooks are executed in parallel. So **gflog** can be unconfigured before some code logs messages. The best way to prevent this is to configure **gflog** without a shutdown hook and to register one shutdown hook which stops your application and then unconfigures **gflog**.
 
