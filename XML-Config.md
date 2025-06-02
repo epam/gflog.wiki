@@ -179,7 +179,8 @@ Contains an optional **layout** element:
 * **%t** - thread name.
 * **%m** - message.
 * **%n** - line break.
-* **%d** - date time.
+* **%d** - date time. By default uses `yyyy-MM-dd HH:mm:ss.SSS` format. Custom format can be specified using {} suffix: or use custom format. For example, ISO 8601 format can be specified as `%d{yyyy-MM-dd'T'HH:mm:ss.SSS'Z'}`.
+
 
 ```xml
 <!-- 2021-03-05 17:14:38.154 INFO [main] Hello there! -->
@@ -193,6 +194,9 @@ Contains an optional **layout** element:
 
 <!-- 5 Mar 2021 17:26:42.990 INFO @ Hello there! -->
 <layout template="%d{d MMM yyyy HH:mm:ss.SSS} %p \0x40 %m%n"/>
+
+<!-- 2021-03-05T17:26:42.990Z INFO @ Hello there! --> 
+<layout template="%d{yyyy-MM-dd'T'HH:mm:ss.SSS'Z'} %p    [%t]: %m%n" zoneId="UTC"/>
 ```
 
 ### Gelf
